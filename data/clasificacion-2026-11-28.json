@@ -1,4 +1,72 @@
 {
- "excluidos_rescatables": [],
+ "excluidos_rescatables": [
+  {
+   "market": "MX",
+   "tema": "Ejército",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Operativos de seguridad interna y enfrentamientos con el crimen organizado en México, no un conflicto bélico.",
+   "ejemplo": [
+    "Enfrentamiento con el Ejército en Jalisco deja siete muertos y cuatro detenidos; buscaban al “Maníaco” - UnoTV",
+    "Ejército y guardia nacional refuerzan Guasave tras hallazgo de camioneta blindada"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Dragon Ball Super: Beerus",
+   "cayo_por": [
+    "gaming"
+   ],
+   "motivo": "Trata sobre una serie de anime en streaming, no sobre un videojuego.",
+   "ejemplo": [
+    "Dragon Ball Super: Beerus es un éxito en streaming y triunfa en Netflix pese a las polémicas, pero es menos popular que la adaptación de un videojuego - LEVELUP"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Murciélagos del Ejército mexicano",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Perfil sobre una unidad del ejército mexicano y su entrenamiento, sin conflicto armado.",
+   "ejemplo": [
+    "Los Murciélagos del Ejército mexicano: quiénes son y cómo se entrenan"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Elisa Shua Dusapin",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Entrevista literaria a una escritora sobre su libro y proceso creativo, no sobre el conflicto armado en sí.",
+   "ejemplo": [
+    "Marquée par la guerre au Proche-Orient, l’écrivaine Elisa Shua Dusapin raconte comment elle a renoncé au roman pour « Sauf la frontière »"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Warren Buffett",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Perfil sobre la labor filantrópica y donaciones privadas del hijo de Warren Buffett en Ucrania.",
+   "ejemplo": [
+    "Il préside un empire financier de 1.200 milliards de dollars, conduit toujours son tracteur et s'est rendu 27 fois en Ukraine: comment le fils de Warren Buffett est devenu le premier donateur privé du pays en guerre - BFM"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Mark Madden’s",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Noticia deportiva de fútbol americano sobre los Steelers, no es conflicto bélico.",
+   "ejemplo": [
+    "Mark Madden’s Hot Take: Steelers shed Aaron Rodgers, reclaim their offensive identity - TribLIVE.com"
+   ]
+  }
+ ],
  "picos": {}
 }
