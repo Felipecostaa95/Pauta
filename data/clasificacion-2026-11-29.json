@@ -1,4 +1,245 @@
 {
  "excluidos_rescatables": [],
- "picos": {}
+ "picos": {
+  "US|mike love": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre el fallecimiento de Mike Love, músico de The Beach Boys."
+  },
+  "US|bondi beach": {
+   "labels": [],
+   "conf": 0.92,
+   "motivo": "Trata sobre un premio al heroísmo en un tiroteo local y noticias de celebridades en Bondi Beach, no de un conflicto bélico."
+  },
+  "US|macy": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre presentaciones y polémicas en el desfile de Acción de Gracias de Macy's."
+  },
+  "US|arman tsarukyan": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre lucha libre y artes marciales mixtas (RAF)."
+  },
+  "US|anna nicole smith": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre un video inédito en homenaje a Anna Nicole Smith."
+  },
+  "US|gayle king": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre una conductora de televisión que se ausenta por duelo familiar."
+  },
+  "US|eric winter": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre la vida personal de un actor de televisión."
+  },
+  "US|nature": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre contenido general de naturaleza y declaraciones de Victoria Beckham."
+  },
+  "US|montana": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre historias en ranchos de Montana y el hallazgo de un fósil."
+  },
+  "US|apple tv": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre ofertas de plataformas de streaming, series y películas."
+  },
+  "US|chris pratt's": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre una nueva película de acción protagonizada por Chris Pratt."
+  },
+  "US|north korea": {
+   "labels": [],
+   "conf": 0.88,
+   "motivo": "Trata sobre política exterior, ciberseguridad y un chatbot de texto en Corea del Norte, no sobre contenido audiovisual generado con IA ni conflicto armado."
+  },
+  "US|aaron rodgers": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre fútbol americano profesional (NFL)."
+  },
+  "US|jojo singer": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo aparece el nombre de la cantante sin titulares que indiquen relación con las categorías."
+  },
+  "US|los angeles": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre un sismo ocurrido en Los Ángeles."
+  },
+  "US|bronson reed": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo figura el nombre del luchador sin titulares que lo vinculen a alguna categoría."
+  },
+  "FR|bordeaux": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre noticias locales, clima y un proceso judicial en Burdeos."
+  },
+  "FR|championnat des nations": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre la final de un campeonato de rugby."
+  },
+  "FR|biarritz": {
+   "labels": [],
+   "conf": 0.94,
+   "motivo": "Trata sobre disturbios en una manifestación interna en Biarritz, no sobre un conflicto armado."
+  },
+  "FR|robert boulin": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre una investigación judicial histórica en Francia."
+  },
+  "FR|sophie marceau": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre literatura, premios y declaraciones de la actriz Sophie Marceau."
+  },
+  "FR|nicolas sarkozy": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre un proceso judicial contra el expresidente francés Nicolas Sarkozy."
+  },
+  "FR|canon francais": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre incidentes en un banquete local en Biarritz, sin relación con conflicto bélico."
+  },
+  "FR|jamel debbouze": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre declaraciones personales y familiares de un comediante."
+  },
+  "FR|laptopspirit": {
+   "labels": [],
+   "conf": 0.94,
+   "motivo": "Trata sobre ofertas de computadoras portátiles generales para estudios, no sobre videojuegos."
+  },
+  "FR|dazn": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre un resumen de fútbol español."
+  },
+  "FR|melissa theuriau": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre la vida familiar de figuras públicas en Francia."
+  },
+  "FR|beach boys": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre el fallecimiento de un integrante de la banda The Beach Boys."
+  },
+  "FR|coupe du monde de biathlon": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre una competencia deportiva de biatlón."
+  },
+  "FR|douze": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre disturbios y detenciones en un acto político interno en París."
+  },
+  "FR|iphone": {
+   "labels": [],
+   "conf": 0.96,
+   "motivo": "Trata sobre ofertas, lanzamientos y configuraciones de teléfonos iPhone."
+  },
+  "FR|ligue 1": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre partidos de la liga francesa de fútbol."
+  },
+  "MX|gran premio de qatar": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre una carrera de Fórmula 1."
+  },
+  "MX|sigma dos": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre encuestas electorales de política interna en España."
+  },
+  "MX|frente amplio": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre elecciones y política interna en España."
+  },
+  "MX|estadio azteca": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre un evento futuro de lucha libre y riñas entre aficionados de fútbol."
+  },
+  "MX|monterrey": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre un partido de fútbol de la Liga MX."
+  },
+  "MX|elizabeth holmes": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre el caso de fraude empresarial de Theranos."
+  },
+  "MX|guillermo almada": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre fútbol mexicano y el técnico Guillermo Almada."
+  },
+  "MX|alejandra guzman": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre el estado de salud y conciertos de la cantante Alejandra Guzmán."
+  },
+  "MX|psoe": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre elecciones y política interna española."
+  },
+  "MX|deportivo la coruna": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre un partido de fútbol de la liga española."
+  },
+  "MX|fia": {
+   "labels": [],
+   "conf": 0.93,
+   "motivo": "Trata sobre declaraciones polémicas del presidente de la FIA en el ámbito de la Fórmula 1, no sobre un conflicto armado en sí."
+  },
+  "MX|hansi flick": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre fútbol profesional y el entrenador del Barcelona."
+  },
+  "MX|italia": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre una feria del libro y partidos de tenis de la Copa Davis."
+  },
+  "MX|liguilla del apertura": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre el torneo de fútbol mexicano."
+  },
+  "MX|los angeles": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre un sismo en Los Ángeles y clasificación deportiva olímpica."
+  },
+  "MX|resultados": {
+   "labels": [],
+   "conf": 0.96,
+   "motivo": "Trata sobre resultados de lotería, lucha libre (WWE WarGames) y elecciones españolas."
+  }
+ }
 }
