@@ -1,0 +1,283 @@
+{
+ "excluidos_rescatables": [
+  {
+   "market": "US",
+   "tema": "Rodrigo Duterte",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Es un juicio por crímenes contra la humanidad ligado a la guerra contra las drogas y política interna, no un conflicto bélico.",
+   "ejemplo": [
+    "Rodrigo Duterte pleads not guilty at his crimes against humanity trial over Philippines 'drug war' killings - BBC"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "HOA",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Es una disputa legal vecinal con una asociación de propietarios, no un conflicto bélico.",
+   "ejemplo": [
+    "Texas homeowner wins HOA war over backyard dispute, leaving board with six-figure bill - Fox News"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Nicholas Galitzine's",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Trata sobre una película bélica en Netflix, no sobre un conflicto armado real.",
+   "ejemplo": [
+    "Nicholas Galitzine's 127-Minute War Movie Is One Of Netflix's Biggest Streaming Hits - SlashFilm"
+   ]
+  }
+ ],
+ "picos": {
+  "US|jojo siwa": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre la ruptura sentimental de celebridades, sin relación con las categorías."
+  },
+  "US|melbourne": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias sobre una boda, un concierto de Harry Styles y vida de celebridades en Melbourne."
+  },
+  "US|michael penix jr": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Solo figura el nombre sin titulares informativos que permitan clasificarlo."
+  },
+  "US|fox": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "El tema trata sobre la cadena Fox en general y solo menciona de paso un videojuego en un titular."
+  },
+  "US|rihanna": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias de espectáculos y un incidente policial en la casa de Rihanna, no es conflicto bélico."
+  },
+  "US|survivor series": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre un evento de lucha libre profesional (WWE)."
+  },
+  "US|john harbaugh": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias deportivas sobre fútbol americano de la NFL."
+  },
+  "US|mike love": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Solo figura el nombre sin contexto ni titulares adicionales."
+  },
+  "US|greece": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Noticias sobre crisis migratoria e investigación policial en Grecia, no es conflicto armado."
+  },
+  "US|jaclyn smith": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Entrevista y declaraciones de una actriz sobre su carrera en Hollywood."
+  },
+  "US|pedro pascal": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Entrevistas personales y de espectáculos sobre el actor Pedro Pascal."
+  },
+  "US|zoe kravitz": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Notas de moda y farándula sobre Zoë Kravitz."
+  },
+  "US|the beach boys": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Solo figura el nombre de la banda sin titulares informativos."
+  },
+  "US|libya": {
+   "labels": [],
+   "conf": 0.75,
+   "motivo": "Principalmente sobre el caso judicial de financiamiento libio de Sarkozy y un bloqueo portuario; sin evidencia clara de tema bélico central."
+  },
+  "US|al jardine": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Solo figura el nombre sin contexto ni titulares."
+  },
+  "US|brian wilson": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Solo figura el nombre sin contexto ni titulares."
+  },
+  "FR|nicolas sarkozy": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre la condena judicial a Nicolas Sarkozy por financiamiento ilegal."
+  },
+  "FR|emilie konig": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Cobertura de un proceso judicial por terrorismo en Francia, no de operaciones militares o guerra."
+  },
+  "FR|gilles lellouche": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias de cine y festivales sobre el actor Gilles Lellouche."
+  },
+  "FR|espagne": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre elecciones legislativas en España, política interna y un caso policial."
+  },
+  "FR|zelensky": {
+   "labels": [
+    "conflicto"
+   ],
+   "conf": 0.85,
+   "motivo": "Aborda la propuesta de cese del fuego en la línea de contacto por parte de Zelenski en el marco de la guerra."
+  },
+  "FR|biarritz": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Disturbios y enfrentamientos con la policía en un evento local en Francia, política interna."
+  },
+  "FR|robert boulin": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Investigación sobre un antiguo caso de homicidio en Francia."
+  },
+  "FR|mike love": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticia sobre el fallecimiento de un músico cofundador de The Beach Boys."
+  },
+  "FR|afrique du sud": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Un partido de rugby y un ataque de un animal a una turista."
+  },
+  "FR|affaire marion wagon": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Investigación policial por la desaparición antigua de una menor."
+  },
+  "FR|palestiniens": {
+   "labels": [
+    "conflicto"
+   ],
+   "conf": 0.75,
+   "motivo": "Refiere a investigaciones sobre acciones del ejército israelí y medidas en el marco del conflicto israelí-palestino."
+  },
+  "FR|rima hassan": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Condena judicial a una eurodiputada en Francia, asunto político y legal interno."
+  },
+  "FR|redouane bougheraba": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Notas sobre la vida personal de un comediante."
+  },
+  "FR|alberto nunez feijoo": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Información sobre política interna y elecciones en España."
+  },
+  "FR|oppenheimer": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Audiencias televisivas de una película y una serie."
+  },
+  "FR|bernard menez": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Solo figura el nombre sin contexto ni titulares."
+  },
+  "MX|chivas": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias deportivas de fútbol mexicano; la mención a la IA es una predicción deportiva, no contenido generado por IA."
+  },
+  "MX|alberto nunez feijoo": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias de política interna y elecciones generales en España."
+  },
+  "MX|pedro sanchez": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias sobre la derrota electoral y renuncia política en España."
+  },
+  "MX|seahawks": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias de fútbol americano de la NFL, incluida una pelea entre jugadores."
+  },
+  "MX|matias almeyda": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias deportivas sobre un entrenador de fútbol."
+  },
+  "MX|partido popular": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Análisis de política interna sobre elecciones en España."
+  },
+  "MX|rey mysterio": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias sobre el retiro de un luchador profesional de la WWE."
+  },
+  "MX|bancoppel": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Reclamos de clientes y fallas bancarias en México."
+  },
+  "MX|pachuca": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Fútbol de la Liga MX; la mención a la IA es una predicción y no contenido audiovisual generado por IA."
+  },
+  "MX|vox": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Cobertura de política interna y resultados electorales en España."
+  },
+  "MX|browns": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias deportivas sobre fútbol americano de la NFL."
+  },
+  "MX|semifinales": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias deportivas sobre semifinales de fútbol mexicano."
+  },
+  "MX|wwe": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias sobre combates y eventos de lucha libre profesional."
+  },
+  "MX|chiapas": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Información sobre sismos en México y una movilización zapatista interna."
+  },
+  "MX|guillermo almada": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias deportivas sobre un entrenador de fútbol."
+  },
+  "MX|andre jardine": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias deportivas sobre la continuidad de un entrenador de fútbol."
+  }
+ }
+}
