@@ -1,0 +1,71 @@
+{
+ "excluidos_rescatables": [
+  {
+   "market": "MX",
+   "tema": "Baile de Debutantes de París",
+   "cayo_por": [
+    "bailes"
+   ],
+   "motivo": "Es una nota sobre el menú gastronómico de un evento social, no sobre tendencias de baile.",
+   "ejemplo": [
+    "El menú del Baile de Debutantes de París 2026: bogavante con remolacha y cítricos, rodaballo asado y un postre clásico francés - Vanitatis"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Gobierno desplegó al Ejército",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Es una protesta laboral y política interna en Bolivia, no un conflicto armado.",
+   "ejemplo": [
+    "Huelga nacional y bloqueos en Bolivia: el Gobierno desplegó al Ejército para proteger servicios esenciales"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Fraimic Review: A Compelling AI Art Frame",
+   "cayo_por": [
+    "contenido_ia"
+   ],
+   "motivo": "Es la reseña de un dispositivo de hardware, no contenido audiovisual generado por IA en sí mismo.",
+   "ejemplo": [
+    "Fraimic Review: A Compelling AI Art Frame That Doesn't Need A Subscription - Engadget"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Australian",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Es una polémica empresarial en la industria de la moda, ajena a las categorías.",
+   "ejemplo": [
+    "Australian fashion brand owner posts grovelling apology after posting 'offensive' video featuring Chinese workers"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "War 4",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Es un análisis de rendimiento en PC del videojuego Warhammer 40K: Dawn of War 4.",
+   "ejemplo": [
+    "Warhammer 40K: Dawn of War 4 PC Performance Analysis - DSOGaming"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Medio Oriente",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "El tema central es el precio de la gasolina en México, mencionando la guerra solo como contexto.",
+   "ejemplo": [
+    "México, entre los cuatro países con menor aumento de gasolina por guerra en Medio Oriente, según la OCDE: Sheinbaum - La Jornada"
+   ]
+  }
+ ],
+ "picos": {}
+}
