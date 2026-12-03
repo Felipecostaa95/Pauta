@@ -1,0 +1,303 @@
+{
+ "excluidos_rescatables": [
+  {
+   "market": "MX",
+   "tema": "Segunda Guerra Mundial",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Referencia histórica a la Segunda Guerra Mundial como contexto de una crisis interna, no cobertura bélica actual.",
+   "ejemplo": [
+    "Remonta Domínguez crisis del narco a Segunda Guerra Mundial - Reforma"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Découvrez",
+   "cayo_por": [
+    "bailes"
+   ],
+   "motivo": "Selección cultural de espectáculos teatrales de danza y musicales, no retos ni tendencias de baile en video.",
+   "ejemplo": [
+    "Découvrez notre sélection : les spectacles de danse et les comédies musicales qui font pétiller les fêtes à Paris - franceinfo"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Nidal Hasan",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Noticia judicial sobre la ejecución del autor de un tiroteo pasado, no un conflicto armado.",
+   "ejemplo": [
+    "La ejecución de Nidal Hasan, autor del tiroteo en Fort Hood, se llevará a cabo el sábado, anuncia el Ejército - CNN en Español"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Warner Bros",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "La expresión bidding war refiere a una puja empresarial por Warner Bros, no a un conflicto armado.",
+   "ejemplo": [
+    "Top Paramount officials and Russia-based mercenary held secret talks during Warner Bros bidding war - The Guardian"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Lettonie",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Bloqueo de camiones en frontera comercial sin mención a acciones bélicas ni tropas.",
+   "ejemplo": [
+    "Des centaines de camions bloqués à la frontière entre la Lettonie et la Russie"
+   ]
+  }
+ ],
+ "picos": {
+  "US|michael caine": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias sobre la trayectoria y fallecimiento del actor Michael Caine."
+  },
+  "US|chi mcbride": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Fallecimiento del actor Chi McBride."
+  },
+  "US|carey hart": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias de espectáculos sobre el divorcio de Pink y Carey Hart."
+  },
+  "US|sherry alberoni": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Fallecimiento de la actriz Sherry Alberoni."
+  },
+  "US|jerry hall": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias de moda sobre el regreso de Jerry Hall a las pasarelas."
+  },
+  "US|pope leo": {
+   "labels": [],
+   "conf": 0.8,
+   "motivo": "Noticias variadas sobre el Papa León, sin tratarse específicamente de un conflicto bélico."
+  },
+  "US|maceo parker": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Fallecimiento del saxofonista Maceo Parker."
+  },
+  "US|mindy kaling": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Eventos de entretenimiento y farándula sobre Mindy Kaling."
+  },
+  "US|britney spears": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Entrevista y noticias de entretenimiento sobre Britney Spears."
+  },
+  "US|emma corrin": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Declaraciones de Emma Corrin sobre una adaptación televisiva."
+  },
+  "US|maine": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias locales y judiciales en Maine."
+  },
+  "US|celebrity race": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias sobre un programa de televisión tipo reality."
+  },
+  "US|dad": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Crónica policial y de sucesos criminales."
+  },
+  "US|gus wenner": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Anuncio de compromiso matrimonial en el ámbito del entretenimiento."
+  },
+  "US|harry": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias sobre la seguridad policial del príncipe Harry y Meghan Markle."
+  },
+  "US|jack skipper": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias sobre un reality show televisivo."
+  },
+  "FR|doctolib": {
+   "labels": [],
+   "conf": 0.92,
+   "motivo": "Trata sobre privacidad de datos de salud y un asistente de IA médico, no sobre contenido audiovisual generado por IA."
+  },
+  "FR|nicolas sarkozy": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Proceso judicial y política en Francia sobre Nicolas Sarkozy."
+  },
+  "FR|gerard larcher": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Política interna en Francia."
+  },
+  "FR|alice huang": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias empresariales y de farándula corporativa sobre Nvidia."
+  },
+  "FR|oqtf": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Política migratoria y procesos legales en Francia."
+  },
+  "FR|incendie de crans montana": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Suceso y proceso judicial por un incendio en Crans-Montana."
+  },
+  "FR|maceo parker": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Fallecimiento del músico Maceo Parker."
+  },
+  "FR|alain lombard": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Fallecimiento del director de orquesta Alain Lombard."
+  },
+  "FR|nagui": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Cambios en un programa de televisión musical."
+  },
+  "FR|gad elmaleh": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias del corazón sobre Gad Elmaleh."
+  },
+  "FR|frederic chatillon": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Política interna francesa."
+  },
+  "FR|google": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias generales de tecnología y dispositivos de Google."
+  },
+  "FR|l'amant double": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo figura el título sin contexto ni evidencia de alguna categoría."
+  },
+  "FR|elena nagapetyan": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo figura el nombre sin contexto ni evidencia de alguna categoría."
+  },
+  "FR|alain carpentier": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo figura el nombre sin contexto ni evidencia de alguna categoría."
+  },
+  "FR|airbus": {
+   "labels": [],
+   "conf": 0.92,
+   "motivo": "Trata sobre inversiones industriales europeas en IA, no sobre contenido generado con IA."
+  },
+  "MX|kiev": {
+   "labels": [
+    "conflicto"
+   ],
+   "conf": 0.98,
+   "motivo": "Ataques con drones rusos en Kiev con víctimas y daños diplomáticos."
+  },
+  "MX|tiempo la noticia digital": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Resumen de noticias generales diversas de un medio digital."
+  },
+  "MX|john wayne": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Polémica por el cambio de nombre de un aeropuerto en California."
+  },
+  "MX|los angeles": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias variadas sobre Los Ángeles, deporte olímpico, clima y un suceso policial."
+  },
+  "MX|israel reyes": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias deportivas sobre dopaje en el fútbol."
+  },
+  "MX|luis miguel": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias de música y espectáculos sobre Luis Miguel."
+  },
+  "MX|marlaska": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Política interna e investigaciones judiciales en España."
+  },
+  "MX|pri": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Política interna y electoral en México."
+  },
+  "MX|unesco": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias culturales sobre patrimonio de la Unesco."
+  },
+  "MX|toluca": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias deportivas de fútbol mexicano."
+  },
+  "MX|zacatecas": {
+   "labels": [],
+   "conf": 0.7,
+   "motivo": "Seguridad interna en México e incidente escolar, no un conflicto bélico o guerra declarada."
+  },
+  "MX|david": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias de fútbol y una multa a Netflix por una película."
+  },
+  "MX|chi mcbride": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Fallecimiento del actor Chi McBride."
+  },
+  "MX|aicm": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias sobre tarifas y transporte en el aeropuerto de la Ciudad de México."
+  },
+  "MX|alejandra guzman": {
+   "labels": [],
+   "conf": 0.92,
+   "motivo": "Noticias de espectáculos y familia sobre Alejandra Guzmán, no sobre retos o tendencias de baile."
+  },
+  "MX|amazon mexico": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Ofertas comerciales de dispositivos electrónicos en Amazon México."
+  }
+ }
+}
