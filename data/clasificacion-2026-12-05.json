@@ -1,4 +1,71 @@
 {
- "excluidos_rescatables": [],
+ "excluidos_rescatables": [
+  {
+   "market": "US",
+   "tema": "Maatrubhumi: May War Rest in Peace",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Solo contiene un título sin contexto suficiente para determinar si se trata de un conflicto real o una obra de ficción.",
+   "ejemplo": [
+    "Maatrubhumi: May War Rest in Peace"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Ejército de EEUU",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Trata sobre una ejecución judicial por un tiroteo interno en una base militar, no sobre un conflicto bélico.",
+   "ejemplo": [
+    "El Ejército de EEUU ejecutó por fusilamiento a Nidal Hasan, el exmilitar que mató a 13 personas en la base de Fort Hood"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "MI6",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Trata sobre advertencias de inteligencia respecto a riesgos de la IA y guerra cognitiva, sin corresponder a contenido generado por IA ni combate armado.",
+   "ejemplo": [
+    "La jefa del MI6 alertó sobre los “riesgos catastróficos” de la IA y del uso de la guerra cognitiva por parte de Rusia - Infobae"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "El Salvador’s",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Aborda la economía de El Salvador y la política interna de seguridad contra pandillas.",
+   "ejemplo": [
+    "El Salvador’s economy takes off after Bukele’s war on gangs. But many are left behind - AP News"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Marie-Thérèse Garcia",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Se refiere a una disputa familiar en Francia, no a un conflicto armado.",
+   "ejemplo": [
+    "\"Affaires sensibles\". \"Ma Dalton\" ou \"Mamie Trésor\" ? Autour de Marie-Thérèse Garcia, la plus vieille détenue de France, deux clans déchirés par une guerre familiale"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Danse avec les stars",
+   "cayo_por": [
+    "bailes"
+   ],
+   "motivo": "Noticia de farándula sobre el caché de una celebridad en un programa de televisión, no contenido de baile.",
+   "ejemplo": [
+    "Exclu Public : Jenifer dans Danse avec les stars, \"un des plus gros cachets de l’histoire de l’émission\" - Public.fr"
+   ]
+  }
+ ],
  "picos": {}
 }
