@@ -1,0 +1,60 @@
+{
+ "excluidos_rescatables": [
+  {
+   "market": "US",
+   "tema": "Root - Rock Paper Shotgun",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Artículo sobre el videojuego Dawn of War 4 en medio especializado de videojuegos.",
+   "ejemplo": [
+    "Dawn of War 4 has me hankering for a Warhammer 40K game as lop-sided as terrific boardgame Root - Rock Paper Shotgun"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "misil",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Es una palabra suelta sin contexto ni titulares que confirmen un conflicto.",
+   "ejemplo": [
+    "misil"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "the Cooper Brothers",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Puja entre estudios de cine por una película, no es un conflicto armado.",
+   "ejemplo": [
+    "No One Has Heard of the Cooper Brothers. Sony Just Bought Their Movie ‘Tickle Monster’ in a 5-Studio Bidding War (Exclusive) - The Hollywood Reporter"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Alain Juillet",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Análisis geopolítico sobre política en Francia y elecciones, sin conflicto armado directo.",
+   "ejemplo": [
+    "UE, OTAN, Ukraine : Qui manipule 2027 en France ? – Alain Juillet"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Zone Militaire",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Prueba tecnológica militar china de interceptación de misiles, sin conflicto armado activo.",
+   "ejemplo": [
+    "La Chine a tenté d’intercepter un missile balistique depuis un satellite placé sur une orbite basse - Zone Militaire"
+   ]
+  }
+ ],
+ "picos": {}
+}
