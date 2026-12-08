@@ -1,4 +1,324 @@
 {
- "excluidos_rescatables": [],
- "picos": {}
+ "excluidos_rescatables": [
+  {
+   "market": "MX",
+   "tema": "Segunda Guerra Mundial",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Trata sobre política actual en Alemania; la Segunda Guerra Mundial es solo referencia histórica.",
+   "ejemplo": [
+    "La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial - BBC",
+    "La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Schlatt Said",
+   "cayo_por": [
+    "gaming"
+   ],
+   "motivo": "El titular es ambiguo y no aporta evidencia sobre ninguna categoría.",
+   "ejemplo": [
+    "Schlatt Said WHAT? 😭"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Gangs Seize HALF The NYC Subway",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Trata sobre seguridad urbana y política interna en Nueva York, no un conflicto bélico.",
+   "ejemplo": [
+    "Gangs Seize HALF The NYC Subway… as Mamdani Begs Trump “SEND TROOPS”"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "World War Two",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Trata sobre política interna alemana usando la guerra solo como hito histórico.",
+   "ejemplo": [
+    "Far right takes power in German state for first time since World War Two"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Zelensky",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Comentarios políticos de Zelensky sobre posibles resultados electorales en Francia.",
+   "ejemplo": [
+    "Guerre en Ukraine : « C’est dangereux pour nous », Zelensky craint une éventuelle victoire de Marine Le Pen - 20 Minutes"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Seconde Guerre mondiale",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Obituario histórico de un veterano, no un conflicto armado actual.",
+   "ejemplo": [
+    "Seconde Guerre mondiale : mort de l’un des derniers «code talkers», ces Amérindiens qui ont défié les Japonais - Le Figaro"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Guerra Fría",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Trata sobre un color de Pantone; la Guerra Fría es solo una comparación estética.",
+   "ejemplo": [
+    "Los rusos dicen que “Aqua Splash”, el nuevo color del año de Pantone, revive el “verde soviético” de la Guerra Fría - CNN en Español"
+   ]
+  }
+ ],
+ "picos": {
+  "US|gk barry": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Ruptura sentimental de celebridades e influencers en redes sociales."
+  },
+  "US|southern california": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias locales variadas del sur de California sobre sismos, clima y sucesos."
+  },
+  "US|harry potter": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Estreno del tráiler de la serie de televisión de Harry Potter y noticias de reparto."
+  },
+  "US|carey hart": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Divorcio de celebridades entre Pink y Carey Hart."
+  },
+  "US|dana white": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Noticias de deportes de combate (UFC/boxeo) y política estadounidense."
+  },
+  "US|mindy kaling": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Declaraciones de una celebridad sobre su pérdida de peso con medicamentos."
+  },
+  "US|frank miller": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Fallecimiento del escritor de cómics Frank Miller."
+  },
+  "US|kelly ripa": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia familiar sobre la boda del hijo de celebridades."
+  },
+  "US|cindy crawford": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Declaraciones de duelo de Cindy Crawford tras la muerte de su hijo."
+  },
+  "US|emmanuel clase": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Información biográfica general sin relación con las categorías."
+  },
+  "US|tiktok": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Acuerdo judicial de TikTok, política en EE. UU. y chismes de redes sociales."
+  },
+  "US|chuck schumer": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Política interna de Estados Unidos."
+  },
+  "US|glp 1": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Artículos de salud y noticias de celebridades sobre fármacos GLP-1."
+  },
+  "US|jensen huang's": {
+   "labels": [],
+   "conf": 0.94,
+   "motivo": "Audiencia ante el Congreso sobre regulación de IA, no contenido multimedia generado por IA."
+  },
+  "US|golden globe": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Nominaciones y reacciones a los premios Golden Globe."
+  },
+  "US|mike love's": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Causa de muerte del músico Mike Love de The Beach Boys."
+  },
+  "FR|vincent bollore": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Agresión física a Vincent Bolloré antes de un juicio por corrupción en París."
+  },
+  "FR|saxe anhalt": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Política regional y elecciones en Alemania."
+  },
+  "FR|ulrich siegmund": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Elección política regional en Alemania."
+  },
+  "FR|samu": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Investigación judicial sobre atención de servicios de emergencia médica en Francia."
+  },
+  "FR|le pen": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Política interna y elecciones presidenciales en Francia."
+  },
+  "FR|epr2": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Política energética y reactores nucleares en Francia."
+  },
+  "FR|quentin deranque": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Investigación judicial y polémica política en Francia."
+  },
+  "FR|tv de la ligue 1": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Derechos televisivos de fútbol en Francia."
+  },
+  "FR|batman": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Fallecimiento del autor de cómics de Batman Frank Miller."
+  },
+  "FR|edf": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Proyectos de reactores nucleares de la empresa eléctrica EDF."
+  },
+  "FR|ligue des champions": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Partidos y transmisión de fútbol de la Liga de Campeones."
+  },
+  "FR|new york": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Crímenes locales, reforma fiscal en Nueva York y ciberseguridad."
+  },
+  "FR|valentin": {
+   "labels": [],
+   "conf": 0.96,
+   "motivo": "Homicidio con arma blanca en Francia, no es conflicto armado bélico."
+  },
+  "FR|dylan thiry": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Juicio contra un influencer por presunto fraude con colectas."
+  },
+  "FR|bollore": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Proceso judicial contra el empresario Vincent Bolloré."
+  },
+  "FR|jean marcel bouguereau": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Fallecimiento del periodista Jean-Marcel Bouguereau."
+  },
+  "MX|final": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Final de fútbol mexicano entre Chivas y Cruz Azul."
+  },
+  "MX|chivas": {
+   "labels": [],
+   "conf": 0.96,
+   "motivo": "Final de fútbol mexicano; una nota menciona predicción de IA, no contenido generado."
+  },
+  "MX|champions league": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Horarios y canales de partidos de fútbol de la Champions League."
+  },
+  "MX|roman": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Imágenes astronómicas captadas por el telescopio espacial Roman de la NASA."
+  },
+  "MX|pri": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Política interna y coaliciones electorales en México."
+  },
+  "MX|alianza lima": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Partidos de vóley y fútbol del club Alianza Lima."
+  },
+  "MX|navidad": {
+   "labels": [],
+   "conf": 0.96,
+   "motivo": "Notas navideñas variadas, cultura pop y religión."
+  },
+  "MX|peru": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Clima, sismo, economía y actualidad general en Perú."
+  },
+  "MX|christian nodal": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Disputa legal y familiar de un cantante, no conflicto bélico."
+  },
+  "MX|hugo sanchez": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias y declaraciones sobre fútbol mexicano."
+  },
+  "MX|manchester city": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Partido de fútbol entre Barcelona y Manchester City."
+  },
+  "MX|cruz azul": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Final de fútbol mexicano entre Cruz Azul y Chivas."
+  },
+  "MX|delia casanova": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Fallecimiento de la actriz mexicana Delia Casanova."
+  },
+  "MX|clausura 2027": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Preparación y fichajes de fútbol mexicano para el torneo Clausura 2027."
+  },
+  "MX|manchester united": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Actualidad deportiva del club de fútbol Manchester United."
+  },
+  "MX|cuba": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Política, economía y suceso de piloto en Cuba sin operaciones militares bélicas."
+  }
+ }
 }
