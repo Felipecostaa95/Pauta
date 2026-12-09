@@ -1,0 +1,334 @@
+{
+ "excluidos_rescatables": [
+  {
+   "market": "US",
+   "tema": "Hobby Lobby",
+   "cayo_por": [
+    "gaming"
+   ],
+   "motivo": "Noticia policial donde una PlayStation solo se menciona de pasada como parte de un pago.",
+   "ejemplo": [
+    "Wife shopped at Hobby Lobby while husband offered hit man grill and PlayStation, then joined in to give details on ex-husband's house: Cops"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Secretario Marco Rubio",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Se refiere a seguridad interior y ofensiva policial contra pandillas en Haití, no a una guerra.",
+   "ejemplo": [
+    "Secretario Marco Rubio destacó la intervención de El Salvador en Haití y pidió sostener la ofensiva contra las pandillas"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Super Bowl",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Noticia deportiva de fútbol americano; el término ofensiva es deportivo.",
+   "ejemplo": [
+    "¡Piensan en el Super Bowl! Tras aplastar a Dallas, los Seahawks refuerzan su ofensiva"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Call Of Duty",
+   "cayo_por": [
+    "gaming"
+   ],
+   "motivo": "Nota de farándula sobre una pareja de celebridades, aunque mencione Call of Duty.",
+   "ejemplo": [
+    "Abbey Clancy fumes at husband Peter Crouch for ignoring her to play Call Of Duty as she reveals she's been exercising naked to get his attention"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "DEMS CUT OFF WAR FUNDS",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Contenido de política interna estadounidense sobre financiamiento, no de conflicto armado.",
+   "ejemplo": [
+    "MAGA Mike CRIES UNCLE as DEMS CUT OFF WAR FUNDS!!!"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "L.A. Lakers Deal & Expansion - Deadline",
+   "cayo_por": [
+    "gaming"
+   ],
+   "motivo": "El tema central es la NBA, apuestas y los Lakers; GTA 6 es solo una mención secundaria.",
+   "ejemplo": [
+    "‘GTA 6’ Is Adam Silver’s New Obsession; NBA Commissioner Also Talks Betting, L.A. Lakers Deal & Expansion - Deadline"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Dean Cain's '",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Disputa política y mediática entre actores; la expresión en guerra es metafórica.",
+   "ejemplo": [
+    "Superman and Lois at war: Teri Hatcher condemns co-star Dean Cain's 'cruel' conservative politics after he joined ICE... and he fires back"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Pékin",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Se refiere a una eventual guerra comercial entre Europa y Pekín, no a un conflicto armado.",
+   "ejemplo": [
+    "L'Europe veut se défendre plus rapidement en cas de guerre commerciale avec Pékin - Orange Actualités"
+   ]
+  }
+ ],
+ "picos": {
+  "US|anthony joshua": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre una pelea de boxeo profesional, no sobre conflicto armado ni otras categorías."
+  },
+  "US|nicky hilton's": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia de farándula y etiqueta sobre la niñera de Nicky Hilton."
+  },
+  "US|carey hart": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia de celebridades sobre el divorcio de Pink y Carey Hart."
+  },
+  "US|instagram": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias de celebridades y redes sociales sin relación con las categorías."
+  },
+  "US|jesse eisenberg": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Declaraciones y noticias de farándula sobre Jesse Eisenberg."
+  },
+  "US|teri hatcher": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Comentarios políticos y de espectáculos de la actriz Teri Hatcher."
+  },
+  "US|frank miller": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Fallecimiento del autor de cómics Frank Miller."
+  },
+  "US|nicky hilton": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia de celebridades sobre Nicky Hilton."
+  },
+  "US|diana": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Subasta de un vestido histórico de la princesa Diana."
+  },
+  "US|robert downey jr": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias de espectáculos y cine sobre Robert Downey Jr."
+  },
+  "US|vevo": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia de la industria musical sobre el cierre de Vevo."
+  },
+  "US|star domain": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Concepto matemático sin evidencia ni relación con las categorías."
+  },
+  "US|primitive accumulation": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Concepto económico sin evidencia ni relación con las categorías."
+  },
+  "US|alex cooper": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Disputa de celebridades y contratos de streaming."
+  },
+  "US|buff": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de farándula sobre el físico de celebridades."
+  },
+  "US|harry potter": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre serie de televisión y tráiler de Harry Potter."
+  },
+  "FR|love actually": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Audiencias televisivas y notas sobre la película Love Actually."
+  },
+  "FR|frank miller": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Fallecimiento y obra del autor de cómics Frank Miller."
+  },
+  "FR|miss france 2027": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "Menciona una predicción de IA para Miss France 2027, no contenido audiovisual generado por IA."
+  },
+  "FR|saxe anhalt": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Política interna alemana; los ataques mencionados son políticos, no bélicos."
+  },
+  "FR|emma thompson": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Nota de espectáculos sobre la película Love Actually y Emma Thompson."
+  },
+  "FR|bernard lavilliers": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Programación de un festival musical en Francia."
+  },
+  "FR|alexandria ocasio cortez": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia de política interna estadounidense."
+  },
+  "FR|le temps": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Titulares variados de prensa sobre política, diplomacia y cine."
+  },
+  "FR|aston villa football club": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Club de fútbol sin relación con las categorías."
+  },
+  "FR|real madrid": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Club de fútbol sin relación con las categorías."
+  },
+  "FR|andrew tate": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia judicial sobre acusaciones contra Andrew Tate."
+  },
+  "FR|bepicolombo": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia científica sobre la sonda espacial BepiColombo en Mercurio."
+  },
+  "FR|bruno retailleau": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia sobre política electoral francesa."
+  },
+  "FR|canon": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Eventos gastronómicos y banquetes en Francia."
+  },
+  "FR|clubic com": {
+   "labels": [],
+   "conf": 0.8,
+   "motivo": "Medio tecnológico generalista con una nota sobre consolas y otra sobre aeronáutica espacial."
+  },
+  "FR|fed": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Economía, tasas de interés de la Fed y mercado de Bitcoin."
+  },
+  "MX|palmeiras": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias deportivas sobre fútbol."
+  },
+  "MX|champions league": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Partidos y programación de fútbol de la Champions League."
+  },
+  "MX|copa intercontinental": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias deportivas sobre la Copa Intercontinental de fútbol."
+  },
+  "MX|van": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Titulares inconexos sobre seguridad, tránsito y operativos urbanos en México."
+  },
+  "MX|messi": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias deportivas y de entretenimiento sobre Lionel Messi."
+  },
+  "MX|panama hoy": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Partido amistoso de fútbol entre Perú y Panamá."
+  },
+  "MX|frank miller": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Fallecimiento del autor de cómics Frank Miller."
+  },
+  "MX|aicm": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Protesta social y bloqueo en el aeropuerto de Ciudad de México."
+  },
+  "MX|ley": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre leyes económicas y pensiones."
+  },
+  "MX|jun maeda": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "Fallecimiento de un creador de anime/obras sin mención explícita a videojuegos en la evidencia."
+  },
+  "MX|cointribune": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias financieras y de criptomonedas sobre Bitcoin."
+  },
+  "MX|fed": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Economía y política monetaria de la Reserva Federal."
+  },
+  "MX|final": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias deportivas sobre la final de fútbol de la Liga MX."
+  },
+  "MX|psv": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Partido de fútbol de la Champions League."
+  },
+  "MX|alcaldesa de valle de bravo": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia judicial y policial sobre una funcionaria en México."
+  },
+  "MX|allan perez": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Fallecimiento de un músico de la banda mexicana CODA."
+  }
+ }
+}
