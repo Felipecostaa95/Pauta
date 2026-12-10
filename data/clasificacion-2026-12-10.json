@@ -1,4 +1,334 @@
 {
- "excluidos_rescatables": [],
- "picos": {}
+ "excluidos_rescatables": [
+  {
+   "market": "MX",
+   "tema": "Detrás del erotismo de",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Refiere a geopolítica y competencia tecnológica, no a un conflicto armado real.",
+   "ejemplo": [
+    "Detrás del erotismo de Nvidia: geopolítica de la primera “guerra gris (sic) tecnológica” de EU/Israel versus China e Irán - Bajo la lupa - La Jornada"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Petro",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Denuncia y retórica de política interna colombiana, no un conflicto bélico.",
+   "ejemplo": [
+    "Abelardo de la Espriella atribuyó el atentado en Pasto dirigido en su contra a los “socios de Petro” y al “heredero de las Farc”: “Estamos en guerra”"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Seconde Guerre mondiale",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Testimonio histórico sobre trabajo forzado en el pasado, sin relación con operaciones bélicas actuales.",
+   "ejemplo": [
+    "« On avait l’impression de devenir des zombies »​ : à 105 ans, un Landais livre le témoignage rare d’un requis du STO durant la Seconde Guerre mondiale - Sud Ouest"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "PC gamer",
+   "cayo_por": [
+    "gaming"
+   ],
+   "motivo": "Trata sobre la compra de hardware por desarrolladores de IA y aclara que no es por videojuegos ni es contenido generado por IA.",
+   "ejemplo": [
+    "Las PC gamer viven un renacimiento, pero no por los videojuegos: ahora los desarrolladores de IA quieren comprarlas - Xataka México"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Travis Scott Shoots",
+   "cayo_por": [
+    "gaming"
+   ],
+   "motivo": "Trata sobre la grabación de un videoclip musical de Travis Scott, mencionando de paso a una actriz de GTA VI.",
+   "ejemplo": [
+    "Travis Scott Shoots Music Video With Actress Who Voiced Lucia in 'GTA VI'"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Asia",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Describe una exhibición de capacidades militares y drones, no un ataque o conflicto armado real.",
+   "ejemplo": [
+    "China exhibe enjambres de drones y capacidades de guerra en red para desafiar la superioridad de EE.UU. en Asia - CNN en Español"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "École de guerre",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Conmemoración del aniversario de una institución educativa militar, no un conflicto armado.",
+   "ejemplo": [
+    "150 ans de l'École de guerre. - elysee.fr"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Ejército",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Uso de camiones militares como ambulancias para atender emergencias climáticas, no acciones bélicas.",
+   "ejemplo": [
+    "El Ejército adapta camiones militares MAN como ambulancias todoterreno para atender emergencias de El Niño en Tumbes"
+   ]
+  }
+ ],
+ "picos": {
+  "US|don mclean": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia sobre el fallecimiento del cantante Don McLean."
+  },
+  "US|new york city": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias sobre seguridad ciudadana y política local en Nueva York."
+  },
+  "US|rick moranis": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de cine sobre el regreso actoral de Rick Moranis."
+  },
+  "US|kaitlan collins": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Entrevista política sobre la Casa Blanca."
+  },
+  "US|dana white": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Discusión y polémica deportiva en artes marciales mixtas y boxeo."
+  },
+  "US|nicky hilton's": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Polémica de farándula y etiqueta sobre Nicky Hilton."
+  },
+  "US|justin bieber's": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de farándula y productos comerciales de Justin Bieber."
+  },
+  "US|spaceballs": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de cine sobre la secuela de Spaceballs."
+  },
+  "US|aaron carter's son": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Información judicial sobre una demanda civil por muerte injusta."
+  },
+  "US|anya taylor joy": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de entretenimiento y moda sobre Anya Taylor-Joy."
+  },
+  "US|carrie ann": {
+   "labels": [],
+   "conf": 0.92,
+   "motivo": "Chismes y declaraciones de un programa televisivo de entretenimiento, no videos de baile."
+  },
+  "US|chris hughes": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de farándula sobre una ruptura sentimental."
+  },
+  "US|denise richards": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Declaraciones de farándula sobre Denise Richards y Charlie Sheen."
+  },
+  "US|fbi": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Noticias institucionales y políticas sobre el FBI."
+  },
+  "US|jensen huang's": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias corporativas y escándalo ejecutivo en Nvidia."
+  },
+  "US|nicky hilton": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Disculpa pública y polémica de farándula de Nicky Hilton."
+  },
+  "FR|eric coquerel": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Política interna y debate presupuestario en Francia."
+  },
+  "FR|ginette kolinka": {
+   "labels": [],
+   "conf": 0.96,
+   "motivo": "Obituario y memoria histórica sobre una sobreviviente de Auschwitz, no un conflicto actual."
+  },
+  "FR|lille": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias variadas de fútbol, sucesos y salud en Lille."
+  },
+  "FR|franceinfo": {
+   "labels": [],
+   "conf": 0.72,
+   "motivo": "Cobertura general del medio franceinfo; solo dos titulares mencionan un error con imágenes retocadas por IA."
+  },
+  "FR|vannes": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Protesta ciudadana y manifestaciones locales en Vannes."
+  },
+  "FR|clichy": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Suceso policial y proceso judicial por agresión en Francia."
+  },
+  "FR|saint nazaire": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Suceso criminal por narcotráfico y noticia local en Saint-Nazaire."
+  },
+  "FR|saxe anhalt": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Política regional e interna en Alemania."
+  },
+  "FR|nice": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Sucesos policiales y noticia científica en Niza."
+  },
+  "FR|vincent bollore": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias judiciales y agresión a un empresario; la mención a la IA es tangencial."
+  },
+  "FR|bourse": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias financieras y bursátiles."
+  },
+  "FR|fed": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias económicas sobre tasas de interés de la Reserva Federal."
+  },
+  "FR|grenoble": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Política municipal y noticias locales en Grenoble."
+  },
+  "FR|l'heure de verite": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Debate y declaraciones políticas en televisión francesa."
+  },
+  "FR|ligue des champions": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Resultados deportivos de fútbol en la Liga de Campeones."
+  },
+  "FR|nunez": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Actualidad política y judicial en Francia."
+  },
+  "MX|joel huiqui": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias deportivas sobre fútbol mexicano."
+  },
+  "MX|andres gudino": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias deportivas sobre fútbol mexicano."
+  },
+  "MX|guadalupe": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias locales, peregrinaciones y seguridad en México."
+  },
+  "MX|champions league": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Resultados y récords de fútbol en la Champions League."
+  },
+  "MX|chivas": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias deportivas de fútbol sobre las Chivas."
+  },
+  "MX|erik lira": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias deportivas sobre el futbolista Erik Lira."
+  },
+  "MX|arsenal": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias deportivas sobre el partido Arsenal vs Real Madrid."
+  },
+  "MX|andres vaca": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Polémica entre comentarista deportivo y creador de contenido sobre transmisiones de fútbol."
+  },
+  "MX|clausura 2027": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de fichajes y camisetas del fútbol mexicano."
+  },
+  "MX|final": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre la final del fútbol mexicano."
+  },
+  "MX|cruz azul vs chivas": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Previa y horarios de un partido de fútbol de la Liga MX."
+  },
+  "MX|rubio": {
+   "labels": [],
+   "conf": 0.96,
+   "motivo": "Declaraciones diplomáticas y políticas sobre cárteles y relaciones exteriores."
+  },
+  "MX|israel": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Cambio político y elección parlamentaria de primer ministro en Israel, no trata sobre acciones bélicas."
+  },
+  "MX|florence cassez": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de televisión y entretenimiento sobre una serie de Prime Video."
+  },
+  "MX|chic magazine": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Variedades sobre mercancía de entretenimiento, salud y estreno de anime."
+  },
+  "MX|cusco": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Partido amistoso de fútbol y protesta social de mineros en Cusco."
+  }
+ }
 }
