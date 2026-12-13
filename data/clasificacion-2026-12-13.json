@@ -1,0 +1,323 @@
+{
+ "excluidos_rescatables": [
+  {
+   "market": "FR",
+   "tema": "Macron – Lisnard",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Es política interna francesa; el uso de la palabra guerra es metafórico.",
+   "ejemplo": [
+    "Guerre, économie, 2027 : Macron – Lisnard : même combat ? - Henri Guaino"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "AI-Generated Game Aftershock Is Actually Fun - Gizmodo",
+   "cayo_por": [
+    "contenido_ia"
+   ],
+   "motivo": "Reseña sobre un videojuego; la categoría de IA aplica a videos, imágenes o audios y no a videojuegos.",
+   "ejemplo": [
+    "Matt Shumer's AI-Generated Game Aftershock Is Actually Fun - Gizmodo"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "INGÉRENCE",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Debate sobre política interna francesa y posible injerencia.",
+   "ejemplo": [
+    "ZELENSKY SUR LE PEN : INGÉRENCE ?"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Mediapart vs Mélenchon",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Disputa política y mediática interna en Francia sin relación con conflictos armados.",
+   "ejemplo": [
+    "Mediapart vs Mélenchon : une guerre de chapelles trotskistes ? - Atlantico"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "México",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Análisis sobre seguridad pública, carteles y política antidrogas en México, no una guerra militar convencional.",
+   "ejemplo": [
+    "How Mexico’s 20-year-old war on drugs has made cartels stronger - Los Angeles Times"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Amazonian",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Uso metafórico de guerra climática para describir el trabajo de bomberos forestales en la Amazonia.",
+   "ejemplo": [
+    "‘It’s a climate war’: the Amazonian fire brigade fighting for the life of the forest and planet | Amazon rainforest - The Guardian"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "TF1 - Purepeople",
+   "cayo_por": [
+    "bailes"
+   ],
+   "motivo": "Noticia de espectáculos y televisión sobre la participación en un programa, no un video de baile.",
+   "ejemplo": [
+    "Miss France 2027 : membre du jury aux côtés d'Évelyne Dhéliat, elle annonce juste avant le début de la cérémonie qu'elle participera à Danse avec les stars sur TF1 - Purepeople"
+   ]
+  }
+ ],
+ "picos": {
+  "US|ufc 335": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre combates deportivos de artes marciales mixtas (UFC)."
+  },
+  "US|robert de niro": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Sketches de comedia televisiva en Saturday Night Live."
+  },
+  "US|serbia": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "Explosión en una fábrica de defensa en Serbia de causa aún desconocida, sin indicios de conflicto bélico."
+  },
+  "US|justin timberlake": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de farándula y música sobre Justin Timberlake."
+  },
+  "US|lacey turner": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Lesión y retiro de una concursante en un programa televisivo, no tendencias o videos de baile."
+  },
+  "US|lee majors": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Obituario del actor de televisión Lee Majors."
+  },
+  "US|nicky hilton": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Polémica viral de celebridades sobre un plato de comida."
+  },
+  "US|al leong": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Obituario del actor de cine Al Leong."
+  },
+  "US|weekend update": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Segmento de sátira política y espectáculo en Saturday Night Live."
+  },
+  "US|history": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Recopilaciones de efemérides positivas históricas."
+  },
+  "US|dick van dyke": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Celebración del cumpleaños 101 del actor Dick Van Dyke."
+  },
+  "US|frankie valli": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre el estado de salud y hospitalización del cantante Frankie Valli."
+  },
+  "US|mick jagger": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de música y apariciones en vivo de Mick Jagger."
+  },
+  "US|john leguizamo": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia de cine sobre el rodaje de una película de Christopher Nolan."
+  },
+  "US|nsync": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de farándula y música sobre la banda NSYNC."
+  },
+  "US|angelina jolie": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Aparición de Angelina Jolie en una alfombra roja."
+  },
+  "FR|serbie": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "Explosión en una fábrica de armamento en Serbia con sospechas de sabotaje, no un conflicto armado."
+  },
+  "FR|ecologistes": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Política interna y alianzas electorales en Francia."
+  },
+  "FR|miss nord pas de calais": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Certamen de belleza Miss Francia 2027."
+  },
+  "FR|gerard filoche": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Obituario de una figura política francesa."
+  },
+  "FR|timothee chalamet": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo aparece el nombre del actor sin contexto de las categorías."
+  },
+  "FR|lee majors": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Obituario del actor Lee Majors."
+  },
+  "FR|marion wagon": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Caso policial y pedido judicial por la desaparición de una persona en 1996."
+  },
+  "FR|nimes": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Suceso policial y marcha política interna en Francia."
+  },
+  "FR|netanyahou": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Política interna israelí sobre un cambio de gobierno."
+  },
+  "FR|miss monde": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Certamen de belleza Miss Mundo."
+  },
+  "FR|mayotte": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Campaña presidencial y política interna francesa en Mayotte."
+  },
+  "FR|naomi whitehead": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Nota sobre la persona más longeva del mundo."
+  },
+  "FR|al leong": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Obituario del actor y doble de riesgo Al Leong."
+  },
+  "FR|jean christophe mitterrand": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Obituario del hijo del expresidente francés François Mitterrand."
+  },
+  "FR|miss ile de france": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Vestuario de una candidata en el certamen Miss Francia 2027."
+  },
+  "FR|belgrade": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Donación de sangre en Belgrado tras la explosión en la fábrica."
+  },
+  "MX|guadalupe": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Hechos de seguridad pública, política y peregrinación religiosa en México."
+  },
+  "MX|g20": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias diplomáticas y políticas sobre la cumbre del G20."
+  },
+  "MX|samuel garcia": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de política interna y administración en México."
+  },
+  "MX|japon": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "Titulares variados sobre Japón sin un conflicto armado activo como tema central."
+  },
+  "MX|cointribune": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias financieras sobre criptomonedas."
+  },
+  "MX|valle de bravo": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Investigación judicial y policial contra una exalcaldesa en México."
+  },
+  "MX|britney spears": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de celebridades sobre Britney Spears."
+  },
+  "MX|final entre chivas": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias deportivas sobre una final de fútbol mexicano."
+  },
+  "MX|serbia": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "Explosión en una fábrica de municiones en Serbia sin mención de conflicto bélico."
+  },
+  "MX|final": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias deportivas sobre finales de fútbol."
+  },
+  "MX|rio": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Notas de naturaleza y tenis."
+  },
+  "MX|alvaro fidalgo": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias personales y deportivas sobre un futbolista."
+  },
+  "MX|vogue mexico": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Artículos de moda, belleza y celebridades."
+  },
+  "MX|australia": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Titulares diversos sobre sucesos policiales, viajes y fútbol."
+  },
+  "MX|javier aguirre": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Declaraciones deportivas de un entrenador de fútbol."
+  },
+  "MX|santa fe": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias deportivas sobre la final del fútbol colombiano."
+  }
+ }
+}
