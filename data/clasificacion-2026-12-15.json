@@ -1,0 +1,290 @@
+{
+ "excluidos_rescatables": [
+  {
+   "market": "US",
+   "tema": "New Democratic",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Es un tema de política interna estadounidense sobre gobernadores y la Guardia Nacional, no un conflicto armado.",
+   "ejemplo": [
+    "New Democratic governors start to pull National Guard troops from DC - The Hill"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Periodistas",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Título de un programa periodístico con uso metafórico o sin evidencia de conflicto armado real.",
+   "ejemplo": [
+    "Los Periodistas - La guerra maldita (13/12/2026)"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Turquía",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Trata sobre acuerdos diplomáticos y venta de armamento, sin mencionar un conflicto armado activo.",
+   "ejemplo": [
+    "Trump anunció la venta de cazas F-35 a Turquía después de que Ankara aceptara deshacerse de los misiles rusos S-400"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Arkema",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Uso metafórico de guerra referido a la competencia industrial por baterías.",
+   "ejemplo": [
+    "Pourquoi Arkema mise sur la R&D en France pour gagner la guerre des batteries - Les Echos"
+   ]
+  }
+ ],
+ "picos": {
+  "US|jacky liang": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre un caso policial y judicial por homicidio en el metro."
+  },
+  "US|ufc 335": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre un evento deportivo de artes marciales mixtas (UFC)."
+  },
+  "US|g20": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Trata sobre diplomacia, comercio y política en la cumbre del G20."
+  },
+  "US|lee majors": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el fallecimiento y trayectoria de un actor."
+  },
+  "US|cleveland com": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Son noticias locales variadas sobre seguridad social, clima y salud."
+  },
+  "US|the jerusalem post": {
+   "labels": [],
+   "conf": 0.75,
+   "motivo": "Agrupa noticias variadas de geopolítica, sanciones y economía de un medio, sin centrarse en un conflicto bélico específico."
+  },
+  "US|frankie valli": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre la hospitalización y estado de salud de un músico."
+  },
+  "US|jamie laing": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre farándula y conflictos personales en un reality show."
+  },
+  "US|snl": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre un programa de televisión y noticias de celebridades."
+  },
+  "US|deen castronovo": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el fallecimiento de un músico."
+  },
+  "US|doomsday": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre el estreno y elenco de una película de superhéroes."
+  },
+  "US|louisiana": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre un suceso policial y un fallo judicial sobre leyes estatales."
+  },
+  "US|kanye west": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre noticias de farándula y vida personal de una celebridad."
+  },
+  "US|rob": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre noticias familiares y declaraciones tras un caso criminal."
+  },
+  "US|chase hooper": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre un peleador y un combate de artes marciales mixtas."
+  },
+  "US|ufc 336": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre la cartelera de un evento deportivo de UFC."
+  },
+  "FR|g20": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Trata sobre acuerdos comerciales, diplomacia y regulación tecnológica en la cumbre del G20."
+  },
+  "FR|lisnard": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre política interna y debates electorales en Francia."
+  },
+  "FR|ginette kolinka": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre polémica política en torno a un homenaje nacional en Francia."
+  },
+  "FR|franceinfo": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Son noticias generales de actualidad, cultura, música y política francesa."
+  },
+  "FR|amazonie": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el fallecimiento de un líder indígena defensor de la Amazonía."
+  },
+  "FR|vianney": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre música, premios y un programa de talentos en Francia."
+  },
+  "FR|rima hassan": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre la sanción y suspensión política de una eurodiputada."
+  },
+  "FR|lee majors": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el fallecimiento de un actor."
+  },
+  "FR|valentina vargas": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre la trayectoria actual de una actriz de cine."
+  },
+  "FR|percee de david lisnard": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre política interna y encuestas electorales en Francia."
+  },
+  "FR|alexandra borchio fontimp": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre un perfil de política electoral en Francia."
+  },
+  "FR|deen castronovo": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el fallecimiento de un músico."
+  },
+  "FR|affaire marion wagon": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre un caso judicial y policial en Francia."
+  },
+  "FR|francois bayrou": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre declaraciones de política electoral francesa."
+  },
+  "FR|clement turpin": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre una polémica arbitral en el fútbol francés."
+  },
+  "FR|freres film 2024": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre una película de cine."
+  },
+  "MX|g20": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre relaciones diplomáticas y comercio en la cumbre del G20."
+  },
+  "MX|final": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre la final de un torneo de fútbol mexicano."
+  },
+  "MX|miami": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre la cobertura diplomática de la cumbre del G20 en Miami."
+  },
+  "MX|chivas": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre fútbol mexicano y el resultado de una final."
+  },
+  "MX|cruz azul": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre fútbol mexicano y los festejos de un campeonato."
+  },
+  "MX|samuel garcia": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre política e investigaciones financieras en México."
+  },
+  "MX|israel": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "Trata sobre el cambio de gobierno, política interna y diplomacia en Israel."
+  },
+  "MX|la maquina": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el festejo de un equipo de fútbol mexicano."
+  },
+  "MX|akron": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre incidentes y reacciones tras una final de fútbol."
+  },
+  "MX|estadio akron": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre un estadio y sucesos de aficionados en un partido de fútbol."
+  },
+  "MX|washington": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre política diplomática y un fallo judicial en Estados Unidos."
+  },
+  "MX|delcy rodriguez": {
+   "labels": [],
+   "conf": 0.96,
+   "motivo": "Trata sobre indultos y política interna en Venezuela."
+  },
+  "MX|final ante cruz azul": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre fútbol mexicano y una lesión en la final."
+  },
+  "MX|irapuato": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre un crimen y homicidio ocurrido durante una transmisión en vivo."
+  },
+  "MX|la habana": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre noticias locales de un incendio, un incidente político y un festival de cine en Cuba."
+  },
+  "MX|las chivas": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre fútbol mexicano y reacciones tras perder una final."
+  }
+ }
+}
