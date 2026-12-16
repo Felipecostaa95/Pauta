@@ -1,0 +1,356 @@
+{
+ "excluidos_rescatables": [
+  {
+   "market": "FR",
+   "tema": "Seconde Guerre mondiale",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Curiosidad histórica y científica sobre un material inspirado en la Segunda Guerra Mundial, no sobre el conflicto armado en sí.",
+   "ejemplo": [
+    "Pendant la Seconde Guerre mondiale, des Britanniques rêvent de construire des porte-avions en glace : cette idée a inspiré un matériau qui rivalise avec le béton - Futura, le média qui explore le monde"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Avengers Infinity War :",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Noticia sobre películas de Marvel, excluida de conflicto bélico.",
+   "ejemplo": [
+    "Avengers Infinity War : Iron Man est mort, alors pourquoi Robert Downey Jr. revient-il dans Doomsday, le nouveau film Marvel ? - Serieously"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Catalina Pérez Correa",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Columna de opinión sobre política interna y seguridad pública.",
+   "ejemplo": [
+    "20 años de guerra. ¿Dejan los militares la seguridad pública?, escribe Catalina Pérez Correa - El Universal"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Corée du Nord",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Noticia política y económica sobre financiación militar interna en Corea del Norte.",
+   "ejemplo": [
+    "La Corée du Nord a aboli les impôts en 1974, maintenant elle fait appel aux dons de ses habitants pour financer ses navires de guerre... mais le volontariat est tout relatif - BFM"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "state - New York Post",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Política interna estadounidense usando 'war' en sentido figurado.",
+   "ejemplo": [
+    "Marco Rubio 2028 presidential buzz ignites ‘internal war’ among aides over next secretary of state - New York Post"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Toledo War",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Sin contexto suficiente en los titulares para confirmar si trata de un conflicto armado real.",
+   "ejemplo": [
+    "Toledo War"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Ejército nacional abrió convocatoria",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Convocatoria laboral y de formación militar, no un conflicto armado.",
+   "ejemplo": [
+    "Ejército nacional abrió convocatoria para soldados profesionales con formación 100% gratuita"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Beyond Good & Evil",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Nombramientos ejecutivos en Ubisoft para franquicias de videojuegos.",
+   "ejemplo": [
+    "Ubisoft hires Total War boss for Beyond Good & Evil, Rayman, and Prince of Persia division - Video Games Chronicle"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "MOLLY CLAYTON",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Conflicto mediático y ruptura personal usando 'war of words' de forma figurada.",
+   "ejemplo": [
+    "GK Barry's side of the poison break-up with Ella Rutherford revealed: Incensed friends break silence to MOLLY CLAYTON to tell story of arrest, 'downfall' and her true 'power' in ugly war of words"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Royaume-Uni",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Debate político interno británico sobre el estado de su presupuesto y capacidad de defensa.",
+   "ejemplo": [
+    "« On n’est pas prêts à la guerre maintenant et on ne sera pas prêts dans mille jours » : au Royaume-Uni, les parlementaires s’inquiètent d’une défense britannique affaiblie - Le Monde.fr"
+   ]
+  }
+ ],
+ "picos": {
+  "US|g20": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre la cumbre diplomática y política del G20, no sobre un conflicto armado."
+  },
+  "US|doomsday": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el estreno y críticas de la película Avengers: Doomsday."
+  },
+  "US|dionne warwick": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el retiro de la cantante Dionne Warwick."
+  },
+  "US|chris hemsworth": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre noticias personales y de alfombra roja del actor Chris Hemsworth."
+  },
+  "US|eamonn": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre conflictos familiares y el funeral del presentador Eamonn Holmes."
+  },
+  "US|robert downey jr": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre la carrera y vida pública del actor Robert Downey Jr."
+  },
+  "US|timothy busfield": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre un proceso judicial contra el actor Timothy Busfield."
+  },
+  "US|cbs": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre programación televisiva y noticias de la cadena CBS."
+  },
+  "US|lily collins": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre la actriz Lily Collins y el cierre de la serie Emily in Paris."
+  },
+  "US|florida": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre sucesos locales, clima y detenciones en Florida."
+  },
+  "US|jamie dornan": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el elenco y tráiler de una película de El Señor de los Anillos."
+  },
+  "US|alex pereira": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre deportes de combate (UFC/MMA), no sobre conflicto armado."
+  },
+  "US|german": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre política migratoria alemana y un iceberg en la Antártida."
+  },
+  "US|new york": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre sucesos locales, arte y bienes raíces en Nueva York."
+  },
+  "US|avengers": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre la película Avengers: Doomsday."
+  },
+  "US|cameo": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el fallecimiento del cofundador de la banda musical Cameo."
+  },
+  "FR|g20": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre declaraciones políticas y diplomáticas en la cumbre del G20."
+  },
+  "FR|ginette kolinka": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre política interna francesa en torno al homenaje a Ginette Kolinka."
+  },
+  "FR|yahoo actualites": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Recopila noticias variadas de salud, farándula y tecnología médica sin relación con las categorías."
+  },
+  "FR|dune 3": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre estrenos y taquilla de cine (Dune 3 y Avengers 5)."
+  },
+  "FR|xenia fedorova": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre una investigación judicial y expulsión por influencia extranjera en Francia."
+  },
+  "FR|iphone": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre telefonía móvil y soporte técnico de iPhone."
+  },
+  "FR|meta": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "Trata sobre desinformación y avances científicos de Meta en neurociencia, no sobre generación de contenido audiovisual con IA."
+  },
+  "FR|universite de nantes": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre una agresión a la presidenta de la Universidad de Nantes."
+  },
+  "FR|frederic vasseur": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre automovilismo (Fórmula 1)."
+  },
+  "FR|clic clic pan pan": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre un rapero y su relación con un político francés."
+  },
+  "FR|quentin deranque": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre política interna y demandas por difamación en Francia."
+  },
+  "FR|nvidia rtx": {
+   "labels": [],
+   "conf": 0.8,
+   "motivo": "Trata sobre la reparación y reemplazo de una tarjeta gráfica Nvidia, sin mencionar videojuegos ni gaming."
+  },
+  "FR|info": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre incidentes escolares y operativos policiales en Francia."
+  },
+  "FR|michel simon": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Solo incluye un nombre propio sin contexto adicional."
+  },
+  "FR|alain cohen acteur": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Solo menciona el nombre de un actor sin contexto adicional."
+  },
+  "FR|raoni metuktire": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Solo incluye un nombre propio sin contexto adicional."
+  },
+  "MX|g20": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre relaciones diplomáticas y política en la cumbre del G20."
+  },
+  "MX|samuel garcia": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre política y asuntos judiciales y fiscales en México."
+  },
+  "MX|lula": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre política internacional y declaraciones diplomáticas de Lula."
+  },
+  "MX|japon": {
+   "labels": [],
+   "conf": 0.92,
+   "motivo": "Trata sobre economía, un zoológico y tensiones diplomáticas sin hechos de conflicto armado directo."
+  },
+  "MX|cuba": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre relaciones diplomáticas y política interna en Cuba."
+  },
+  "MX|clausura 2027": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre fútbol mexicano (Liga MX)."
+  },
+  "MX|america femenil": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre fútbol femenino en México."
+  },
+  "MX|bono": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre un subsidio económico estatal y prevención de estafas en Perú."
+  },
+  "MX|copa del rey": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre fútbol español (Copa del Rey)."
+  },
+  "MX|eugenio derbez": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre entretenimiento y la reacción de un actor ante una final de fútbol."
+  },
+  "MX|huiqui": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre fútbol mexicano (Cruz Azul)."
+  },
+  "MX|periodico am": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre noticias locales de accidentes, seguridad y un concurso de robótica."
+  },
+  "MX|pumas femenil": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre fútbol femenino en México."
+  },
+  "MX|g 20": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre relaciones diplomáticas y cooperación internacional en el G-20."
+  },
+  "MX|christian ebere": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre un jugador de fútbol profesional."
+  },
+  "MX|takaichi": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre relaciones diplomáticas, ayuda por un terremoto y la detención de un periodista."
+  }
+ }
+}
