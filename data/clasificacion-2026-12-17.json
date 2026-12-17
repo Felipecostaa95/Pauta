@@ -1,4 +1,301 @@
 {
- "excluidos_rescatables": [],
- "picos": {}
+ "excluidos_rescatables": [
+  {
+   "market": "US",
+   "tema": "NAZA",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Se refiere a un documental sobre víctimas civiles y las películas no califican como conflicto bélico.",
+   "ejemplo": [
+    "Documentary 'NAZA' examines the civilian casualties of Israel's war in Gaza - PBS"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Drivers AMD Radeon Software Adrenalin",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Actualización de controladores gráficos con soporte para próximos videojuegos.",
+   "ejemplo": [
+    "Drivers AMD Radeon Software Adrenalin 26.12.1 WHQL con Soporte para Rayman Legends Retold, Warhammer 40K: Dawn of War 4 y Silver Palace - PC Master Race Latinoamérica"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Trump’s AI",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Informa sobre política y terminología de IA en el G20, no sobre contenido generado por IA ni combates.",
+   "ejemplo": [
+    "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change - CNBC"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Seven Years' War",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Mención aislada a un conflicto histórico del siglo XVIII sin contexto noticioso actual.",
+   "ejemplo": [
+    "Seven Years' War"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Chantal Ladesou",
+   "cayo_por": [
+    "bailes"
+   ],
+   "motivo": "Noticia sobre el elenco de un programa de televisión, no sobre retos o videos de baile como contenido.",
+   "ejemplo": [
+    "« Danse avec les stars » 2027 avec Lebouseuh, Jenifer, Chantal Ladesou et huit autres candidats - Le HuffPost"
+   ]
+  }
+ ],
+ "picos": {
+  "US|congress": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias sobre política interna y legislación del Congreso estadounidense."
+  },
+  "US|cuba": {
+   "labels": [],
+   "conf": 0.8,
+   "motivo": "Menciona tensiones políticas y posible acción militar, pero no un conflicto armado real en curso."
+  },
+  "US|timothy busfield": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre un actor y acusaciones judiciales."
+  },
+  "US|miami": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Cobertura de política y rodaje cinematográfico en Miami."
+  },
+  "US|mexico": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias sobre política, comercio y naturaleza en México."
+  },
+  "US|doomsday": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre el estreno y críticas de una película de superhéroes."
+  },
+  "US|jimmy kimmel": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de entretenimiento y celebridades en una alfombra roja."
+  },
+  "US|ethan klein": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Polémica personal relacionada con un pódcast de entretenimiento."
+  },
+  "US|chris noth": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre la vida personal de un actor."
+  },
+  "US|g20": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias diplomáticas y políticas sobre la cumbre del G20."
+  },
+  "US|snl": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de farándula y televisión estadounidense."
+  },
+  "US|epstein": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias sobre legislación y política estadounidense."
+  },
+  "US|viola davis": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de celebridades en el estreno de una película."
+  },
+  "US|sarah mcbride": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Declaraciones políticas en Estados Unidos."
+  },
+  "US|ah meng": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Solo contiene un nombre sin contexto adicional."
+  },
+  "US|australia": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias variadas de actualidad, sucesos y entretenimiento en Australia."
+  },
+  "FR|ginette kolinka": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Homenaje nacional y debate político en Francia."
+  },
+  "FR|g20": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Cobertura diplomática y política de la cumbre del G20."
+  },
+  "FR|republique": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias sobre política interna, justicia y manifestaciones en Francia."
+  },
+  "FR|dune": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias sobre cine y ciencia ficción, sin tratar sobre generación de contenido con IA."
+  },
+  "FR|tebboune": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias sobre política, economía y deportes en Argelia."
+  },
+  "FR|franceinfo": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Titulares variados de actualidad; menciona la IA como herramienta de sugerencias, no como contenido generado."
+  },
+  "FR|tiktok": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Sanción regulatoria de la Unión Europea a una red social."
+  },
+  "FR|pierre palmade": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de actualidad sobre un comediante francés."
+  },
+  "FR|nimes": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias policiales y judiciales en Francia."
+  },
+  "FR|guadeloupe": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de actualidad y clima en Guadalupe."
+  },
+  "FR|parcoursup": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre educación y admisiones universitarias en Francia."
+  },
+  "FR|parlement": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre reformas legislativas parlamentarias."
+  },
+  "FR|serge moati": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Obituario de un periodista francés."
+  },
+  "FR|var": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Suceso policial interno en Francia, no un conflicto bélico."
+  },
+  "FR|olivier lamarre": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Nombramiento corporativo en el sector energético francés."
+  },
+  "FR|j k rowling": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre el estreno de una serie de televisión."
+  },
+  "MX|samuel garcia": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre política y asuntos judiciales en México."
+  },
+  "MX|g20": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias diplomáticas y de actualidad sobre la cumbre del G20."
+  },
+  "MX|avengers": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Noticias sobre una película de superhéroes y su impacto cultural."
+  },
+  "MX|oficial": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre fichajes y entrenadores de fútbol."
+  },
+  "MX|latinus": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Programas informativos y política mexicana."
+  },
+  "MX|ramon juarez": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias deportivas sobre un futbolista."
+  },
+  "MX|el diario": {
+   "labels": [],
+   "conf": 0.96,
+   "motivo": "Titulares variados de prensa sobre sucesos, cultura y economía."
+  },
+  "MX|santa fe": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre un campeonato de fútbol en Colombia."
+  },
+  "MX|corea del norte": {
+   "labels": [],
+   "conf": 0.78,
+   "motivo": "Tensiones geopolíticas, lanzamiento de proyectil de prueba y resolución de la ONU, sin conflicto armado activo."
+  },
+  "MX|intramed": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias médicas y de salud."
+  },
+  "MX|levelup": {
+   "labels": [],
+   "conf": 0.65,
+   "motivo": "Mezcla titulares de anime, streaming y ofertas de PC, sin definir claramente el tema solo como videojuegos."
+  },
+  "MX|maduro": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Procesos judiciales internacionales y política venezolana."
+  },
+  "MX|imposible": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre un récord deportivo en fútbol."
+  },
+  "MX|ciudad de mexico": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre legislación de alquileres en Ciudad de México."
+  },
+  "MX|florida": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias sobre sucesos, clima y un accidente aéreo en Florida."
+  },
+  "MX|masterchef celebrity'": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre un programa de telerrealidad culinaria."
+  }
+ }
 }
