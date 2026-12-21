@@ -1,4 +1,347 @@
 {
- "excluidos_rescatables": [],
- "picos": {}
+ "excluidos_rescatables": [
+  {
+   "market": "US",
+   "tema": "Caio Borralho",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Cruce de declaraciones entre peleadores de artes marciales mixtas, no es conflicto armado.",
+   "ejemplo": [
+    "‘You can go f*ck yourself’: Paulo Costa, Caio Borralho engage in war of words over coach’s comments"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Gears of War",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Declaraciones del creador de Gears of War sobre el uso de herramientas de IA en estudios de videojuegos.",
+   "ejemplo": [
+    "Creador de Gears of War asegura que casi todos los estudios ya usan IA, pero no lo admiten"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "EJÉRCITO ACABA",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Contenido sensacionalista sobre política interna mexicana, no conflicto bélico.",
+   "ejemplo": [
+    "DOMINGAZO! SAMUEL GARCIA LE PEDIRÁ PERDÓN A HARFUCH TRUMP SHEINBAUM ¡EJÉRCITO ACABA DE HACERLO! HOY"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Bluetooth",
+   "cayo_por": [
+    "gaming"
+   ],
+   "motivo": "Guía general de regalos tecnológicos donde GTA VI es solo una mención secundaria.",
+   "ejemplo": [
+    "GTA VI, montre connectée, enceinte Bluetooth… Les cadeaux high-tech de dernière minute à moins de 100 euros - Le Figaro"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Peter Crouch",
+   "cayo_por": [
+    "bailes"
+   ],
+   "motivo": "Anécdota de una caída en un concierto, no contenido enfocado en tendencias o coreografías de baile.",
+   "ejemplo": [
+    "Peter Crouch falls off the stage after performing energetic dance routine at Kasabian gig following boozy afternoon at the darts"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Guerra de Titanes (2026)",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Título sin contexto de conflicto armado real, refiere a un evento de entretenimiento o lucha libre.",
+   "ejemplo": [
+    "Guerra de Titanes (2026)"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Ejército del este de",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Sucesión de mando militar y política interna en Libia, sin reportes de combate activo.",
+   "ejemplo": [
+    "Sadam Haftar sucede a su padre Jalifa al frente del Ejército del este de Libia y confirma la sucesión dinástica"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "collector god of war laufey",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Referencia a una edición coleccionista vinculada al videojuego God of War.",
+   "ejemplo": [
+    "collector god of war laufey"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Ejército Zapatista",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Pronunciamiento político y social del EZLN en México, no conflicto armado.",
+   "ejemplo": [
+    "Ejército Zapatista llama a la población a solidarizarse con madres buscadoras; con CNTE, exige protección para ellas - El Universal"
+   ]
+  }
+ ],
+ "picos": {
+  "US|frankie valli": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el fallecimiento del cantante Frankie Valli."
+  },
+  "US|snl": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre entretenimiento televisivo y celebridades en SNL."
+  },
+  "US|miami": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre un arresto de una figura televisiva y rodaje de cine en Miami."
+  },
+  "US|nick cannon's": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre farándula y conflictos personales entre celebridades."
+  },
+  "US|us senate": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre política interna y legislación del Senado de EE. UU."
+  },
+  "US|openai": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "Trata sobre noticias corporativas y demostraciones de OpenAI, no sobre contenido audiovisual generado por IA."
+  },
+  "US|dune": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre taquilla y estrenos de cine."
+  },
+  "US|el nino": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre clima, sequías e inundaciones por el fenómeno de El Niño."
+  },
+  "US|four seasons": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre la banda Four Seasons y el fallecimiento de Frankie Valli."
+  },
+  "US|iceland": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre osos polares abatidos en Islandia."
+  },
+  "US|jacob elordi": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre farándula y citas de celebridades."
+  },
+  "US|lance henriksen": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el fallecimiento del actor Lance Henriksen."
+  },
+  "US|kelly morrison": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre política interna y designación senatorial en EE. UU."
+  },
+  "US|nfl": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre fútbol americano de la NFL."
+  },
+  "US|nba": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre baloncesto de la NBA."
+  },
+  "US|kanye west": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre celebridades y la renovación de votos de Kanye West."
+  },
+  "FR|liban": {
+   "labels": [],
+   "conf": 0.72,
+   "motivo": "Trata principalmente sobre una visita navideña de Macron a fuerzas de paz de la Finul y política libanesa, sin describir combates activos."
+  },
+  "FR|elysee": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre política interna francesa en torno al Elíseo."
+  },
+  "FR|morbihan": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre incidentes sociales y la custodia de un menor en Francia."
+  },
+  "FR|bretagne": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre medio ambiente y un programa de televisión en Bretaña."
+  },
+  "FR|russie": {
+   "labels": [
+    "conflicto"
+   ],
+   "conf": 0.88,
+   "motivo": "Incluye ataques ucranianos en Belgorod, operaciones militares con drones y acciones contra soldados en la guerra de Ucrania."
+  },
+  "FR|l'ia": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "Trata sobre el impacto general y económico de la IA, no específicamente sobre videos, imágenes o audios generados por IA."
+  },
+  "FR|michael olise": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre un futbolista y su actitud en redes."
+  },
+  "FR|grenoble": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Trata sobre política local y preservación ambiental en Grenoble."
+  },
+  "FR|celine dion": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre música y un programa de talentos televisivo."
+  },
+  "FR|beyrouth": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre el proceso judicial por la explosión en el puerto de Beyrouth de 2020."
+  },
+  "FR|islande": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre osos polares abatidos en Islandia."
+  },
+  "FR|jean noel barrot": {
+   "labels": [],
+   "conf": 0.82,
+   "motivo": "Trata sobre una visita diplomática del canciller francés a Israel y Gaza."
+  },
+  "FR|philip young": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre una condena judicial por crímenes sexuales en Reino Unido."
+  },
+  "FR|pyrenees": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre nevadas y turismo invernal en los Pirineos."
+  },
+  "FR|thailande": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre migración, trata de personas y alerta sanitaria por dengue en Tailandia."
+  },
+  "FR|jacques peyrat": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre política local en Francia."
+  },
+  "MX|kudasai": {
+   "labels": [],
+   "conf": 0.82,
+   "motivo": "Trata principalmente sobre noticias y estrenos de anime, con menciones secundarias a IA y un juego móvil."
+  },
+  "MX|colombia": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Trata sobre noticias variadas de Colombia: seguridad interna, economía, delitos y fútbol."
+  },
+  "MX|lionel messi": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre fútbol y vida social de Lionel Messi."
+  },
+  "MX|carlos mazon": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre una agresión física en la vía pública a un político español."
+  },
+  "MX|mbappe": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre fútbol y el jugador Kylian Mbappé."
+  },
+  "MX|carlos tevez": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el retiro y partido homenaje del futbolista Carlos Tévez."
+  },
+  "MX|diego alonso": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre fútbol y el nuevo entrenador del club Toluca."
+  },
+  "MX|tiago nunes": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre fútbol y el nuevo director técnico de Tigres."
+  },
+  "MX|ari telch": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre un incidente policial menor del actor Ari Telch."
+  },
+  "MX|gobierno": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre política gubernamental española y compra de cazas en Bélgica."
+  },
+  "MX|peru": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre clima, gastronomía navideña, desastres naturales y seguridad penitenciaria en Perú."
+  },
+  "MX|efe": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre cine, espectáculos musicales y desastres climáticos."
+  },
+  "MX|nayarit": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre política interna y seguridad pública en México."
+  },
+  "MX|samuel": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre política interna en México."
+  },
+  "MX|llego": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre política interna mexicana y fichajes de fútbol."
+  },
+  "MX|facil": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre recetas de cocina fáciles y rápidas."
+  }
+ }
 }
