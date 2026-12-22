@@ -1,0 +1,247 @@
+{
+ "excluidos_rescatables": [],
+ "picos": {
+  "US|richard portnow": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre el fallecimiento del actor Richard Portnow, no aplica a ninguna categoría."
+  },
+  "US|lance henriksen": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia sobre la muerte del actor Lance Henriksen."
+  },
+  "US|seen": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Mezcla un clip de fútbol americano y el fallecimiento de un actor."
+  },
+  "US|kelly morrison": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia de política interna en Estados Unidos."
+  },
+  "US|lauren boebert": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia de política interna en Estados Unidos."
+  },
+  "US|michael bolton": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Actualización sobre la salud del cantante Michael Bolton."
+  },
+  "US|taika waititi": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticia de cine y televisión sobre una adaptación cinematográfica."
+  },
+  "US|singapore": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia judicial sobre una agresión en un vuelo en Singapur."
+  },
+  "US|frankie valli's": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia sobre el fallecimiento y vida personal del cantante Frankie Valli."
+  },
+  "US|james kennedy": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia de farándula sobre el nacimiento del hijo de una personalidad de TV."
+  },
+  "US|gaza": {
+   "labels": [
+    "conflicto"
+   ],
+   "conf": 0.95,
+   "motivo": "Reporta bombardeos israelíes en Gaza con víctimas mortales y negociaciones sobre el conflicto."
+  },
+  "US|the four seasons band": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo refiere al nombre de una banda musical sin contexto de las categorías."
+  },
+  "US|bob gaudio": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo refiere al nombre de un músico sin relación con las categorías."
+  },
+  "US|tommy devito musician": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo refiere al nombre de un músico sin relación con las categorías."
+  },
+  "US|peter gallagher": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo refiere al nombre de un actor sin relación con las categorías."
+  },
+  "US|nick massi": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo refiere al nombre de un músico sin relación con las categorías."
+  },
+  "FR|liban": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "Visita diplomática de Macron a tropas de paz de la ONU y decisiones judiciales, sin describir combates ni ataques activos."
+  },
+  "FR|beyrouth": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Trata sobre procesos judiciales por la explosión en el puerto de Beyrouth y tiroteos en una protesta."
+  },
+  "FR|le grand continent": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Titulares variados de un medio sobre política francesa, comercio y agentes de OpenAI, sin contenido generado por IA."
+  },
+  "FR|pascal praud": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Comentarios de un presentador francés sobre un atentado frustrado en Francia."
+  },
+  "FR|catherine pollard": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia diplomática sobre el nombramiento interino en la ONU."
+  },
+  "FR|el nino": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia climática sobre el fenómeno El Niño."
+  },
+  "FR|zdnet": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias tecnológicas sobre Linux, Rust y criptografía."
+  },
+  "FR|lance henriksen": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia sobre la muerte del actor Lance Henriksen."
+  },
+  "FR|amine kessaci": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia de política interna francesa."
+  },
+  "FR|charente libre": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Titulares variados de salud y ciencia de un medio regional."
+  },
+  "FR|l'ia": {
+   "labels": [],
+   "conf": 0.88,
+   "motivo": "Noticias generales sobre inteligencia artificial en elecciones, investigación y comportamiento, no sobre contenido audiovisual generado por IA ni industria de videojuegos."
+  },
+  "FR|margaux": {
+   "labels": [],
+   "conf": 0.92,
+   "motivo": "Noticia judicial sobre el proceso contra una ciudadana francesa vinculada al yihadismo."
+  },
+  "FR|faux": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Verificación de hechos sobre protestas policiales y capacidades de ChatGPT."
+  },
+  "FR|mon petit doigt m'a dit film": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Referencia a una película sin relación con las categorías."
+  },
+  "FR|rio bravo film": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Referencia a una película sin relación con las categorías."
+  },
+  "FR|frankie valli": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo refiere al nombre del cantante sin relación con las categorías."
+  },
+  "MX|santiago banos": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia deportiva sobre la salida de un directivo del club de fútbol América."
+  },
+  "MX|alondra de la parra": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia sobre denuncias de abuso y la postura de la directora de orquesta Alondra de la Parra."
+  },
+  "MX|alvarez de toledo": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia de política interna española."
+  },
+  "MX|periodismo": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Titulares variados sobre narcotráfico, cine y seguridad en IA sin tratar sobre contenido generado por IA."
+  },
+  "MX|lance henriksen": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia sobre la muerte del actor Lance Henriksen."
+  },
+  "MX|feijoo": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia de política interna española."
+  },
+  "MX|loteria": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia sobre los premios de la Lotería de Navidad en España."
+  },
+  "MX|rayadas": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia deportiva sobre fútbol femenil mexicano."
+  },
+  "MX|frankie valli": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia sobre el fallecimiento del cantante Frankie Valli."
+  },
+  "MX|tenia": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias de política mexicana y un homicidio en Culiacán."
+  },
+  "MX|coapa": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia deportiva sobre fichajes y campeonatos del club América."
+  },
+  "MX|at t": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia de telecomunicaciones sobre el fin de la red 3G de AT&T."
+  },
+  "MX|maduro": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Reacciones políticas sobre la captura de Nicolás Maduro sin reportar acciones bélicas en curso."
+  },
+  "MX|aguilas": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia deportiva sobre la salida de Santiago Baños del club América."
+  },
+  "MX|armenia": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias sobre arqueología y política económica en Armenia."
+  },
+  "MX|carolina flores": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia judicial sobre una extradición por un caso de feminicidio."
+  }
+ }
+}
