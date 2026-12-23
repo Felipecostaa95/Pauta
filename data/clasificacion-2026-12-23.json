@@ -1,49 +1,249 @@
 {
- "excluidos_rescatables": [
-  {
-   "market": "US",
-   "tema": "Abbey Clancy",
-   "cayo_por": [
-    "conflicto"
-   ],
-   "motivo": "Noticia de farándula sobre una discusión matrimonial sin relación con las categorías.",
-   "ejemplo": [
-    "Abbey Clancy clashes with husband Peter Crouch about how laid back he is as she fumes 'it's highly offensive, you don't care about anything'"
-   ]
+ "excluidos_rescatables": [],
+ "picos": {
+  "US|clint eastwood": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia sobre el fallecimiento del actor y director Clint Eastwood."
   },
-  {
-   "market": "MX",
-   "tema": "SOLTARÓN A",
-   "cayo_por": [
-    "conflicto"
-   ],
-   "motivo": "Contenido sensacionalista de política interna mexicana, no un conflicto bélico.",
-   "ejemplo": [
-    "TRUMP LLEGÓ EL FINAL! HARFUCH SHEINBAUM ¡SOLTARÓN A LOS LEONES DEL EJÉRCITO MEXICANO CAMPECHANEANDO"
-   ]
+  "US|clint eastwood's": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Artículos sobre la vida personal y homenajes tras la muerte de Clint Eastwood."
   },
-  {
-   "market": "FR",
-   "tema": "Reporters sans frontières",
-   "cayo_por": [
-    "conflicto"
-   ],
-   "motivo": "Noticia de política interna francesa que usa la palabra guerra en sentido figurado.",
-   "ejemplo": [
-    "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\""
-   ]
+  "US|bam margera": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Noticia policial sobre el arresto de Bam Margera por conducir ebrio."
   },
-  {
-   "market": "MX",
-   "tema": "HARFUCH URGENTE",
-   "cayo_por": [
+  "US|u s": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "Noticias generales sobre política interna y exterior de Estados Unidos, sin centrarse en un conflicto armado."
+  },
+  "US|arnold schwarzenegger": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Homenajes de celebridades tras la muerte de Clint Eastwood."
+  },
+  "US|the legend of zelda": {
+   "labels": [],
+   "conf": 0.78,
+   "motivo": "Trata sobre el tráiler de una película con actores y no sobre videojuegos."
+  },
+  "US|eisenkot": {
+   "labels": [
     "conflicto"
    ],
-   "motivo": "Titular sensacionalista de política interna mexicana y seguridad, no conflicto bélico.",
-   "ejemplo": [
-    "TRUMP ¡HARFUCH URGENTE SE SALIÓ DE CONTROL! SOLDADOS LLEGAN DE SORPRESA ¡LOS ATRAPAN! SHEINBAUM HOY"
-   ]
+   "conf": 0.9,
+   "motivo": "Aborda operaciones militares, ataques israelíes en Gaza y posibles acciones en Irán."
+  },
+  "US|jake paul": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias sobre deportes de combate y pesajes de boxeo o MMA."
+  },
+  "US|justin timberlake's": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias de farándula y declaraciones personales sobre Justin Timberlake."
+  },
+  "US|sky ferreira's": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Disputa entre cantantes por créditos musicales."
+  },
+  "US|grinch": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Contenido variado navideño, de baloncesto y astronomía."
+  },
+  "US|taylor swift": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias de celebridades sobre Taylor Swift."
+  },
+  "US|nick cannon": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias sobre las finanzas y vida familiar de Nick Cannon."
+  },
+  "US|shannon brown": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Noticia de entretenimiento sobre la salud de Shannon Brown."
+  },
+  "US|bruce willis": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Información sobre el estado de salud del actor Bruce Willis."
+  },
+  "US|phonearena": {
+   "labels": [],
+   "conf": 0.96,
+   "motivo": "Noticias tecnológicas sobre teléfonos inteligentes."
+  },
+  "FR|clint eastwood": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Cobertura sobre la muerte y trayectoria de Clint Eastwood."
+  },
+  "FR|el nino": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Noticias climáticas sobre el fenómeno de El Niño y desastres naturales."
+  },
+  "FR|franceinfo": {
+   "labels": [],
+   "conf": 0.88,
+   "motivo": "Titulares diversos de un medio generalista sin un tema único."
+  },
+  "FR|amine kessaci": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Noticias sobre política electoral francesa."
+  },
+  "FR|elysee": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Actualidad política e institucional de la presidencia francesa."
+  },
+  "FR|hollywood": {
+   "labels": [],
+   "conf": 0.8,
+   "motivo": "Noticias generales de cine y actores en Hollywood, aunque algunas mencionan una actriz IA."
+  },
+  "FR|premier ministre": {
+   "labels": [],
+   "conf": 0.92,
+   "motivo": "Noticias de política y economía sobre primeros ministros."
+  },
+  "FR|la douane": {
+   "labels": [],
+   "conf": 0.96,
+   "motivo": "Noticia local francesa sobre una pasantía rechazada en el Elíseo."
+  },
+  "FR|jake paul": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Contenido de entretenimiento y boxeo con Jake Paul."
+  },
+  "FR|dejan soskic": {
+   "labels": [],
+   "conf": 0.88,
+   "motivo": "Crisis política interna en Serbia con menciones a sospechas de sabotaje."
+  },
+  "FR|dune": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Noticias sobre cine y películas de Denis Villeneuve."
+  },
+  "FR|livret a": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Información sobre ahorro y finanzas personales en Francia."
+  },
+  "FR|pont de crimee": {
+   "labels": [
+    "conflicto"
+   ],
+   "conf": 0.82,
+   "motivo": "Aborda la infraestructura estratégica del puente de Crimea y ataques ucranianos en el marco de la guerra."
+  },
+  "FR|tours": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Sucesos locales y policiales en la ciudad de Tours."
+  },
+  "FR|richard portnow": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia sobre el fallecimiento del actor Richard Portnow."
+  },
+  "FR|mosimann": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Noticia sobre un programa de televisión musical."
+  },
+  "MX|clint eastwood": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Cobertura sobre el fallecimiento y trayectoria de Clint Eastwood."
+  },
+  "MX|rayadas": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias deportivas sobre la final de fútbol femenino mexicano."
+  },
+  "MX|navidad": {
+   "labels": [],
+   "conf": 0.96,
+   "motivo": "Noticias variadas sobre la temporada navideña."
+  },
+  "MX|america femenil": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias deportivas sobre el campeonato de fútbol femenino."
+  },
+  "MX|alvarez de toledo": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias de política parlamentaria en España."
+  },
+  "MX|santiago banos": {
+   "labels": [],
+   "conf": 0.94,
+   "motivo": "Noticias deportivas sobre la salida de un directivo de fútbol."
+  },
+  "MX|samuel": {
+   "labels": [],
+   "conf": 0.92,
+   "motivo": "Noticias sobre política mexicana y seguridad pública."
+  },
+  "MX|lopez doriga digital": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Titulares diversos de un medio de noticias generalista."
+  },
+  "MX|amlo": {
+   "labels": [],
+   "conf": 0.96,
+   "motivo": "Noticias sobre política mexicana."
+  },
+  "MX|espinof": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Noticias sobre cine, taquilla y series de televisión."
+  },
+  "MX|liga mx femenil": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias deportivas de la liga mexicana de fútbol femenino."
+  },
+  "MX|rauw alejandro": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias de farándula sobre la paternidad de Rauw Alejandro."
+  },
+  "MX|richard portnow": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia sobre la muerte del actor Richard Portnow."
+  },
+  "MX|liga femenil": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias deportivas sobre fútbol femenino."
+  },
+  "MX|vox": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias sobre política parlamentaria española."
+  },
+  "MX|acapulco": {
+   "labels": [],
+   "conf": 0.93,
+   "motivo": "Noticias locales de Acapulco sobre un motín carcelario y tarifas en restaurantes."
   }
- ],
- "picos": {}
+ }
 }
