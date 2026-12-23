@@ -1,0 +1,49 @@
+{
+ "excluidos_rescatables": [
+  {
+   "market": "US",
+   "tema": "Abbey Clancy",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Noticia de farándula sobre una discusión matrimonial sin relación con las categorías.",
+   "ejemplo": [
+    "Abbey Clancy clashes with husband Peter Crouch about how laid back he is as she fumes 'it's highly offensive, you don't care about anything'"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "SOLTARÓN A",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Contenido sensacionalista de política interna mexicana, no un conflicto bélico.",
+   "ejemplo": [
+    "TRUMP LLEGÓ EL FINAL! HARFUCH SHEINBAUM ¡SOLTARÓN A LOS LEONES DEL EJÉRCITO MEXICANO CAMPECHANEANDO"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "Reporters sans frontières",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Noticia de política interna francesa que usa la palabra guerra en sentido figurado.",
+   "ejemplo": [
+    "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\""
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "HARFUCH URGENTE",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Titular sensacionalista de política interna mexicana y seguridad, no conflicto bélico.",
+   "ejemplo": [
+    "TRUMP ¡HARFUCH URGENTE SE SALIÓ DE CONTROL! SOLDADOS LLEGAN DE SORPRESA ¡LOS ATRAPAN! SHEINBAUM HOY"
+   ]
+  }
+ ],
+ "picos": {}
+}
