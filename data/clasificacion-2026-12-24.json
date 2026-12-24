@@ -1,303 +1,245 @@
 {
- "excluidos_rescatables": [
-  {
-   "market": "US",
-   "tema": "Kamikaze Pilot Who Survived",
-   "cayo_por": [
-    "conflicto"
-   ],
-   "motivo": "Es un obituario sobre el fallecimiento de un ex piloto, no sobre un conflicto armado en curso.",
-   "ejemplo": [
-    "Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99 - The New York Times"
-   ]
-  },
-  {
-   "market": "US",
-   "tema": "Air Jordans",
-   "cayo_por": [
-    "gaming"
-   ],
-   "motivo": "Es una noticia policial sobre un robo de zapatillas y consola, no sobre videojuegos.",
-   "ejemplo": [
-    "Man pulls gun on gaming buddy during late-night 'Grand Theft Auto VI' session, robs him of 3 pairs of Air Jordans and Xbox before fleeing with the loot: Police"
-   ]
-  },
-  {
-   "market": "US",
-   "tema": "Selling Sunset",
-   "cayo_por": [
-    "conflicto"
-   ],
-   "motivo": "Polémica mediática y de farándula en torno a un reality show.",
-   "ejemplo": [
-    "Nick Cannon's baby mamas Bre Tiesi and LaNisha launch into online war as the Selling Sunset star is branded a 'jigsaw faced jezebel' after Netflix show exposed family chaos"
-   ]
-  },
-  {
-   "market": "MX",
-   "tema": "Congreso de EE UU",
-   "cayo_por": [
-    "conflicto"
-   ],
-   "motivo": "Es una disputa comercial y política por chips de IA, no un conflicto armado ni contenido generado por IA.",
-   "ejemplo": [
-    "El Congreso de EE UU abre una guerra con China por los chips para inteligencia artificial - EL PAÍS"
-   ]
-  },
-  {
-   "market": "FR",
-   "tema": "Le Maître de guerre",
-   "cayo_por": [
-    "conflicto"
-   ],
-   "motivo": "Título sin evidencia contextual que podría corresponder a una obra cultural o película.",
-   "ejemplo": [
-    "Le Maître de guerre"
-   ]
-  }
- ],
+ "excluidos_rescatables": [],
  "picos": {
   "US|cedric doumbe": {
    "labels": [],
-   "conf": 0.95,
-   "motivo": "Trata sobre una pelea de artes marciales mixtas o boxeo, no un conflicto bélico ni otra categoría."
+   "conf": 0.98,
+   "motivo": "Trata sobre un combate de artes marciales/boxeo entre Jake Paul y Cédric Doumbé, no de las categorías buscadas."
   },
   "US|clint eastwood's": {
    "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre el fallecimiento, herencia y trayectoria del actor Clint Eastwood."
+  },
+  "US|paris": {
+   "labels": [],
    "conf": 0.98,
-   "motivo": "Noticias sobre el fallecimiento y patrimonio de un actor de cine."
+   "motivo": "Trata sobre la serie Emily in Paris y un suceso policial en París."
   },
   "US|clint eastwood": {
    "labels": [],
-   "conf": 0.98,
-   "motivo": "Tributos y obituario de un actor y director de cine."
-  },
-  "US|sheng thao": {
-   "labels": [],
-   "conf": 0.98,
-   "motivo": "Caso judicial por corrupción política."
-  },
-  "US|jon hamm": {
-   "labels": [],
-   "conf": 0.98,
-   "motivo": "Declaraciones de un actor sobre una cirugía médica relacionada con una serie."
-  },
-  "US|ryan lochte": {
-   "labels": [],
-   "conf": 0.98,
-   "motivo": "Noticia de espectáculos sobre una boda."
-  },
-  "US|irs": {
-   "labels": [],
-   "conf": 0.98,
-   "motivo": "Información fiscal y legal sobre impuestos e inmigración."
-  },
-  "US|mexican": {
-   "labels": [],
-   "conf": 0.95,
-   "motivo": "Notas policiales y judiciales sin relación con las categorías."
-  },
-  "US|parenting group posts that range from mildly concerning": {
-   "labels": [],
-   "conf": 0.98,
-   "motivo": "Recopilación de publicaciones de humor sobre crianza."
-  },
-  "US|peru": {
-   "labels": [],
-   "conf": 0.98,
-   "motivo": "Noticia sobre desastres naturales y deslizamientos de tierra."
-  },
-  "US|robert carradine's": {
-   "labels": [],
-   "conf": 0.98,
-   "motivo": "Noticia sobre un acuerdo en una demanda judicial."
-  },
-  "US|saber": {
-   "labels": [
-    "gaming"
-   ],
-   "conf": 0.98,
-   "motivo": "Noticias de la industria de videojuegos sobre remakes y lanzamientos de Saber."
+   "conf": 0.99,
+   "motivo": "Notas biográficas y homenajes tras la muerte de Clint Eastwood."
   },
   "US|taylor sheridan": {
    "labels": [],
+   "conf": 0.99,
+   "motivo": "Declaraciones y anécdotas de cine y televisión sobre el creador Taylor Sheridan."
+  },
+  "US|taser": {
+   "labels": [],
    "conf": 0.98,
-   "motivo": "Entrevista sobre la vida personal y carrera de un guionista de televisión."
+   "motivo": "Sucesos policiales vinculados al uso de pistolas Taser en Estados Unidos."
   },
-  "US|personal life of clint eastwood": {
+  "US|sheng thao": {
    "labels": [],
-   "conf": 0.95,
-   "motivo": "Tema biográfico sobre un actor sin indicios de las categorías."
+   "conf": 0.99,
+   "motivo": "Noticias judiciales y políticas sobre la exalcaldesa de Oakland Sheng Thao."
   },
-  "US|frances fisher": {
+  "US|bruce willis": {
    "labels": [],
-   "conf": 0.95,
-   "motivo": "Solo figura el nombre de una actriz sin relación con las categorías."
+   "conf": 0.99,
+   "motivo": "Actualizaciones sobre el estado de salud y la demencia del actor Bruce Willis."
   },
-  "US|francesca eastwood": {
+  "US|nick cannon": {
    "labels": [],
-   "conf": 0.95,
-   "motivo": "Solo figura el nombre de una actriz sin relación con las categorías."
+   "conf": 0.99,
+   "motivo": "Noticias de farándula sobre la vida familiar y finanzas de Nick Cannon."
+  },
+  "US|peru": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Desastres naturales por deslizamientos de tierra en Perú."
+  },
+  "US|oregon": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Un tiroteo policial y alertas meteorológicas en Oregón."
+  },
+  "US|turkiye": {
+   "labels": [],
+   "conf": 0.92,
+   "motivo": "Turismo local y el primer vuelo de un avión de combate en Turquía, sin referirse a un conflicto armado activo."
+  },
+  "US|chad lowe": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Declaraciones del actor Chad Lowe tras el fallecimiento de su hija."
+  },
+  "US|jon hamm": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de entretenimiento sobre una cirugía de cuerdas vocales del actor Jon Hamm."
+  },
+  "US|katy perry": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Nota de celebridades sobre Katy Perry y Justin Trudeau patinando sobre hielo."
+  },
+  "US|meta": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Fallo judicial en Países Bajos sobre la venta de gafas inteligentes de Meta, sin vínculo con IA generativa ni gaming."
   },
   "FR|pantin": {
    "labels": [],
-   "conf": 0.98,
-   "motivo": "Suceso policial y judicial ocurrido en Francia."
+   "conf": 0.99,
+   "motivo": "Crónica policial sobre un grave hecho contra dos bebés en Pantin, Francia."
+  },
+  "FR|macron": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Política interna francesa y tensiones diplomáticas con Irán, sin conflicto bélico."
   },
   "FR|jure n 2": {
    "labels": [],
-   "conf": 0.95,
-   "motivo": "Título de una película sin relación con las categorías."
+   "conf": 0.98,
+   "motivo": "Referencia al título de una película (Juré n° 2)."
+  },
+  "FR|rasonque": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de salud y política sanitaria sobre un medicamento contra el cáncer de páncreas."
+  },
+  "FR|cyril hanouna": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Denuncia judicial contra el presentador televisivo Cyril Hanouna."
+  },
+  "FR|noel": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "El tema trata sobre la Navidad en general; aunque un titular menciona una tregua entre Rusia y Ucrania, el conflicto no es el foco del tema."
+  },
+  "FR|grece": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Política interna, juicio por espionaje y un desalojo en Grecia."
+  },
+  "FR|lisieux": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Un ataque racista en la vía pública y reacciones políticas en Francia, no un conflicto armado."
+  },
+  "FR|harry potter": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Polémica y estreno de la nueva serie de Harry Potter."
+  },
+  "FR|francois hollande": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Nota de sociedad sobre François Hollande y Julie Gayet en una pista de patinaje."
+  },
+  "FR|bally bagayoko": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Política municipal en Saint-Denis, Francia."
+  },
+  "FR|clint eastwood": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Comentarios políticos y homenajes vinculados a Clint Eastwood."
+  },
+  "FR|rougeole": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Salud pública sobre casos de sarampión (rougeole)."
   },
   "FR|filmographie de clint eastwood": {
    "labels": [],
-   "conf": 0.98,
-   "motivo": "Listado sobre la trayectoria cinematográfica de un actor y director."
+   "conf": 0.99,
+   "motivo": "Filmografía del actor y director Clint Eastwood."
   },
-  "FR|josey wales hors la loi": {
+  "FR|paris match": {
    "labels": [],
-   "conf": 0.95,
-   "motivo": "Título de una película clásica sin relación con las categorías."
+   "conf": 0.99,
+   "motivo": "Noticias de espectáculos y celebridades publicadas por Paris Match."
   },
-  "FR|sondra locke": {
-   "labels": [],
-   "conf": 0.95,
-   "motivo": "Nombre de una persona sin contexto de las categorías."
-  },
-  "FR|http": {
-   "labels": [],
-   "conf": 0.9,
-   "motivo": "Solo menciona el protocolo web sin relación con las categorías."
-  },
-  "FR|scott eastwood": {
-   "labels": [],
-   "conf": 0.95,
-   "motivo": "Solo figura el nombre de un actor sin relación con las categorías."
-  },
-  "FR|kyle eastwood": {
-   "labels": [],
-   "conf": 0.95,
-   "motivo": "Solo figura el nombre de una persona sin relación con las categorías."
-  },
-  "FR|francesca eastwood": {
-   "labels": [],
-   "conf": 0.95,
-   "motivo": "Solo figura el nombre de una actriz sin relación con las categorías."
-  },
-  "FR|alison eastwood": {
-   "labels": [],
-   "conf": 0.95,
-   "motivo": "Solo figura el nombre de una actriz sin relación con las categorías."
-  },
-  "FR|carmel by the sea": {
-   "labels": [],
-   "conf": 0.95,
-   "motivo": "Nombre de una localidad sin contexto de las categorías."
-  },
-  "FR|gran torino": {
-   "labels": [],
-   "conf": 0.95,
-   "motivo": "Título de una película sin relación con las categorías."
-  },
-  "FR|impitoyable": {
-   "labels": [],
-   "conf": 0.95,
-   "motivo": "Título de una película sin relación con las categorías."
-  },
-  "FR|le bon la brute et le truand": {
-   "labels": [],
-   "conf": 0.95,
-   "motivo": "Título de una película sin relación con las categorías."
-  },
-  "FR|million dollar baby": {
-   "labels": [],
-   "conf": 0.95,
-   "motivo": "Título de una película sin relación con las categorías."
-  },
-  "FR|frances fisher": {
-   "labels": [],
-   "conf": 0.95,
-   "motivo": "Solo figura el nombre de una actriz sin relación con las categorías."
-  },
-  "MX|clint eastwood": {
+  "FR|aurillac": {
    "labels": [],
    "conf": 0.98,
-   "motivo": "Notas sobre el fallecimiento y trayectoria cinematográfica de un actor."
+   "motivo": "Publicaciones sobre un gato en un club de rugby y formación en microbiología en Aurillac."
   },
   "MX|nochebuena": {
    "labels": [],
-   "conf": 0.98,
-   "motivo": "Noticias de clima, economía y festividades navideñas."
+   "conf": 0.99,
+   "motivo": "Noticias de clima, tipo de cambio y psicología alrededor de la Nochebuena."
   },
-  "MX|america femenil": {
+  "MX|clint eastwood": {
    "labels": [],
-   "conf": 0.98,
-   "motivo": "Noticias deportivas de fútbol femenil."
+   "conf": 0.99,
+   "motivo": "Cine y causa de muerte del actor Clint Eastwood."
   },
   "MX|navidad": {
    "labels": [],
-   "conf": 0.98,
-   "motivo": "Notas variadas sobre festividades, horarios comerciales, clima y sismos."
+   "conf": 0.99,
+   "motivo": "Comercio, clima y actualidad general en torno a la Navidad."
   },
-  "MX|alice soto": {
+  "MX|messi": {
    "labels": [],
    "conf": 0.98,
-   "motivo": "Noticia deportiva sobre fútbol femenil."
+   "motivo": "Noticias y clips de fútbol sobre Lionel Messi."
   },
-  "MX|lizbeth ovalle": {
+  "MX|america femenil": {
    "labels": [],
-   "conf": 0.98,
-   "motivo": "Noticia deportiva sobre fútbol femenil."
+   "conf": 0.99,
+   "motivo": "Fútbol femenino mexicano sobre el club América Femenil."
   },
-  "MX|cayetana alvarez de toledo": {
+  "MX|hollywood": {
    "labels": [],
-   "conf": 0.98,
-   "motivo": "Noticia sobre política española."
-  },
-  "MX|rauw alejandro": {
-   "labels": [],
-   "conf": 0.98,
-   "motivo": "Noticia de espectáculos sobre la vida personal de un cantante."
-  },
-  "MX|angel villacampa": {
-   "labels": [],
-   "conf": 0.98,
-   "motivo": "Noticia deportiva sobre un entrenador de fútbol femenil."
+   "conf": 0.99,
+   "motivo": "Noticias de la industria del cine en Hollywood."
   },
   "MX|gam": {
    "labels": [],
    "conf": 0.98,
-   "motivo": "Accidente con pirotecnia en un vehículo."
+   "motivo": "Accidente por explosión de un auto con pirotecnia en la Gustavo A. Madero."
+  },
+  "MX|precio": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Cotización del dólar y del euro en distintos países."
+  },
+  "MX|china": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Temas variados sobre salud, energía, política e industria de chips para IA (no contenido generado por IA)."
   },
   "MX|cristiano ronaldo": {
    "labels": [],
-   "conf": 0.98,
-   "motivo": "Noticia deportiva sobre fútbol."
+   "conf": 0.99,
+   "motivo": "Actualidad deportiva y récords de goles de Cristiano Ronaldo."
   },
-  "MX|acapulco": {
+  "MX|millonarios": {
    "labels": [],
-   "conf": 0.98,
-   "motivo": "Notas sobre turismo, gastronomía y cobros municipales."
-  },
-  "MX|asia": {
-   "labels": [],
-   "conf": 0.85,
-   "motivo": "Menciona tensión diplomática por gasto militar y tráfico de fauna, sin conflicto armado real."
-  },
-  "MX|camara de los lores": {
-   "labels": [],
-   "conf": 0.98,
-   "motivo": "Noticia sobre política e instituciones del Reino Unido."
-  },
-  "MX|catherine pollard": {
-   "labels": [],
-   "conf": 0.98,
-   "motivo": "Noticia diplomática sobre un nombramiento en la ONU."
+   "conf": 0.99,
+   "motivo": "Opinión política y noticias del club de fútbol Millonarios."
   },
   "MX|centella": {
    "labels": [],
-   "conf": 0.98,
-   "motivo": "Noticia sobre un accidente vial que involucró a luchadores."
+   "conf": 0.99,
+   "motivo": "Accidente vial que involucró a luchadores profesionales en Michoacán."
+  },
+  "MX|magaly medina": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias legales y televisivas sobre la conductora Magaly Medina."
+  },
+  "MX|manelick": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Investigación penal contra Manelick de la Parra."
+  },
+  "MX|samuel garcia": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Resoluciones judiciales y política en México respecto a Samuel García."
+  },
+  "MX|santa claus": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Recomendaciones sobre juguetes y seguimiento navideño de Santa Claus."
   }
  }
 }
