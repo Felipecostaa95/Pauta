@@ -1,4 +1,247 @@
 {
  "excluidos_rescatables": [],
- "picos": {}
+ "picos": {
+  "US|jake paul": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Trata sobre una pelea de boxeo entre Jake Paul y Cédric Doumbé, no sobre un conflicto bélico."
+  },
+  "US|keke wyatt": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia sobre el fallecimiento del hijo de la cantante Keke Wyatt."
+  },
+  "US|sudan": {
+   "labels": [
+    "conflicto"
+   ],
+   "conf": 0.95,
+   "motivo": "Informa sobre ataques con drones, enfrentamientos transfronterizos de fuerzas armadas y la guerra en Sudán."
+  },
+  "US|jennifer lawrence": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Anécdota sobre la carrera actoral de Jennifer Lawrence."
+  },
+  "US|brooke shields": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia de entretenimiento sobre la vida familiar de Brooke Shields."
+  },
+  "US|pixel": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias de tecnología sobre teléfonos inteligentes Google Pixel."
+  },
+  "US|international space station": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia espacial sobre una caminata en la Estación Espacial Internacional."
+  },
+  "US|nasa": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "Noticias variadas sobre la NASA y el espacio, sin describir un conflicto armado real."
+  },
+  "US|jk rowling": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre la serie de televisión de Harry Potter y JK Rowling."
+  },
+  "US|kate middleton": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Celebraciones navideñas de la familia real británica."
+  },
+  "US|paul": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Resultados y resúmenes de combates de boxeo y artes marciales."
+  },
+  "US|pope leo": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "Cobertura del mensaje navideño del papa León, que menciona guerras e IA solo de paso."
+  },
+  "US|paris": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Suceso policial en París y noticias sobre la serie Emily in Paris."
+  },
+  "US|bethlehem": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Celebración navideña en Belén."
+  },
+  "US|norad": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Seguimiento navideño de Santa Claus mediante el rastreador de NORAD."
+  },
+  "US|carey": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de espectáculos y salud sobre Mariah Carey."
+  },
+  "FR|jake paul": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Pelea de boxeo entre Jake Paul y Cédric Doumbé."
+  },
+  "FR|cuba": {
+   "labels": [],
+   "conf": 0.72,
+   "motivo": "Refiere a tensiones diplomáticas y amenazas de una posible intervención militar, sin un conflicto armado activo en los titulares."
+  },
+  "FR|francois hollande": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias sobre política francesa y un video de saludo de François Hollande."
+  },
+  "FR|noel": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias generales sobre celebraciones, clima y regalos de Navidad."
+  },
+  "FR|el nino": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Desastres climáticos e inundaciones provocadas por el fenómeno El Niño."
+  },
+  "FR|leon xiv": {
+   "labels": [],
+   "conf": 0.88,
+   "motivo": "Mensaje y bendición de Navidad del papa León XIV."
+  },
+  "FR|thailande": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Noticias variadas sobre Tailandia en economía, inversión en IA y biología, sin relación con las categorías."
+  },
+  "FR|cyril feraud": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Publicación familiar del presentador francés Cyril Féraud."
+  },
+  "FR|clint eastwood": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias y homenajes vinculados al cineasta Clint Eastwood."
+  },
+  "FR|lisieux": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Sucesos locales, protesta y accidente ferroviario en Lisieux."
+  },
+  "FR|grenoble": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Incidente policial local en Grenoble tras una fuga vehicular."
+  },
+  "FR|bally bagayoko": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Polémica política municipal en Saint-Denis."
+  },
+  "FR|bercy": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias económicas, fiscales y de ciberseguridad en Francia."
+  },
+  "FR|detroit d'ormuz": {
+   "labels": [],
+   "conf": 0.7,
+   "motivo": "Menciona el paso de buques pese a un bloqueo estadounidense en el estrecho de Ormuz, sin detallar combates o ataques armados."
+  },
+  "FR|jerusalem": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Relato periodístico y récord de temperaturas en Jerusalén."
+  },
+  "FR|neige": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Información meteorológica sobre nieve y tormentas en Estados Unidos."
+  },
+  "MX|nochebuena": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Pronósticos del clima para Nochebuena en México y Estados Unidos."
+  },
+  "MX|navidad": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Mensajes y notas generales sobre la celebración de Navidad."
+  },
+  "MX|samuel garcia": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de política interna y procesos judiciales en México."
+  },
+  "MX|el espectador": {
+   "labels": [],
+   "conf": 0.88,
+   "motivo": "Titulares variados del medio El Espectador, incluyendo citas científicas falsas con IA que no son contenido audiovisual."
+  },
+  "MX|el espanol": {
+   "labels": [],
+   "conf": 0.96,
+   "motivo": "Titulares variados del medio El Español sobre política internacional y testimonios laborales."
+  },
+  "MX|paraguay": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Inundaciones y víctimas causadas por El Niño en Paraguay."
+  },
+  "MX|amazon": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias comerciales y fiscales sobre compras en Amazon."
+  },
+  "MX|aragon": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Accidente con pirotecnia en un cortejo fúnebre en Ciudad de México."
+  },
+  "MX|tragedia": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Reportes sobre accidentes domésticos y de pirotecnia."
+  },
+  "MX|jake paul": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Reacciones y memes sobre un combate de boxeo de Jake Paul."
+  },
+  "MX|jorge ortiz de pinedo": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Estado de salud y hospitalización del actor Jorge Ortiz de Pinedo."
+  },
+  "MX|legionarios de cristo": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Caso judicial y extradición de un sacerdote en México."
+  },
+  "MX|papa noel": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Historias y curiosidades sobre Papá Noel."
+  },
+  "MX|tamaulipas": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias locales en Tamaulipas sobre clima, política y medio ambiente."
+  },
+  "MX|youtube": {
+   "labels": [],
+   "conf": 0.97,
+   "motivo": "Novedades y tendencias generales de la plataforma YouTube."
+  },
+  "MX|michael": {
+   "labels": [],
+   "conf": 0.68,
+   "motivo": "Mezcla una escena de cine con una polémica sobre presunto uso de IA en el proyecto 'Michael', sin precisar contenido audiovisual generado con IA."
+  }
+ }
 }
