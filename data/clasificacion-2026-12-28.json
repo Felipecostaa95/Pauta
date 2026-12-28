@@ -1,4 +1,94 @@
 {
- "excluidos_rescatables": [],
+ "excluidos_rescatables": [
+  {
+   "market": "US",
+   "tema": "Alyssa Scott Claimed",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Es una noticia de farándula sobre una disputa de custodia, no un conflicto armado.",
+   "ejemplo": [
+    "Nick Cannon's Baby Mama Alyssa Scott Claimed Ex Was Dating Porn Star During Custody War",
+    "Nick Cannon's Baby Mama Alyssa Scott Claimed Ex Was Dating Porn Star During Custody War - TMZ"
+   ]
+  },
+  {
+   "market": "FR",
+   "tema": "MENTIR SUR",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Trata sobre acusaciones de política interna contra Netanyahu respecto al 7 de octubre.",
+   "ejemplo": [
+    "🇮🇱 NETANYAHOU ACCUSÉ DE MENTIR SUR LE 7 OCTOBRE !"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Amenazó",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Es un hecho delictivo doméstico por amenazas y tenencia de armas.",
+   "ejemplo": [
+    "Amenazó de muerte a su hijo y cayó con un arsenal de guerra: tenía hasta granadas y municiones de artillería"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Tropical Baile de Año Nuevo",
+   "cayo_por": [
+    "bailes"
+   ],
+   "motivo": "Anuncia un evento público festivo de Año Nuevo, no retos ni videos de baile.",
+   "ejemplo": [
+    "Tropical Baile de Año Nuevo en Reforma - El Universal"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Presley",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Nota de celebridades sobre Cindy Crawford tras el fallecimiento de su hijo.",
+   "ejemplo": [
+    "Cindy Crawford soldiers on with daughter Kaia during Christmas trip to Mexico after breaking silence on son Presley's death"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Asaltan Walmart de la Ejército",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Es una noticia policial sobre el robo a un supermercado en una calle llamada Ejército.",
+   "ejemplo": [
+    "Asaltan Walmart de la Ejército y se llevan más de 70 mil pesos - El Diario"
+   ]
+  },
+  {
+   "market": "MX",
+   "tema": "Golpean Ejército",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Operativos de seguridad pública contra cárteles del narcotráfico en México.",
+   "ejemplo": [
+    "Golpean Ejército y GN a 'Los Chapitos', 'La Mayiza' y CJNG en operativos en cuatro estados - La Jornada"
+   ]
+  },
+  {
+   "market": "US",
+   "tema": "Citing Iran War - The New York Times",
+   "cayo_por": [
+    "conflicto"
+   ],
+   "motivo": "Trata sobre dificultades en campañas electorales de política interna estadounidense.",
+   "ejemplo": [
+    "Donald Trump Jr. Says It Was ‘Hard to Campaign’ in 2026, Citing Iran War - The New York Times"
+   ]
+  }
+ ],
  "picos": {}
 }
