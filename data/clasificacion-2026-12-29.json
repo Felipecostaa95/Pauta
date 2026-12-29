@@ -1,0 +1,257 @@
+{
+ "excluidos_rescatables": [],
+ "picos": {
+  "US|cuba": {
+   "labels": [
+    "conflicto"
+   ],
+   "conf": 0.95,
+   "motivo": "Los titulares tratan sobre ataques militares de precisión de Estados Unidos contra Cuba y la respuesta militar cubana."
+  },
+  "US|nick cannon's": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias de farándula sobre divorcios, relaciones personales y deudas fiscales de Nick Cannon."
+  },
+  "US|aaron taylor johnson": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias de cine y entretenimiento sobre casting de James Bond y la película Werwulf."
+  },
+  "US|taiwan": {
+   "labels": [],
+   "conf": 0.75,
+   "motivo": "Trata sobre tensiones geopolíticas y operaciones marítimas sin mencionar enfrentamientos ni ataques armados."
+  },
+  "US|eve brenner": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Obituario de la actriz de voz Eve Brenner."
+  },
+  "US|zac brown's": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Chismes de farándula sobre un divorcio y una ruptura amorosa."
+  },
+  "US|camryn manheim": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia sobre la pérdida de peso de la actriz Camryn Manheim."
+  },
+  "US|aspen": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de celebridades de vacaciones esquiando en Aspen."
+  },
+  "US|2026 united states attack on cuba": {
+   "labels": [
+    "conflicto"
+   ],
+   "conf": 0.95,
+   "motivo": "El tema refiere explícitamente a un ataque armado de Estados Unidos contra Cuba en 2026."
+  },
+  "US|katharine mcphee": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo aparece el nombre de la artista sin evidencia de ninguna categoría."
+  },
+  "US|richard marx": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo aparece el nombre del músico sin evidencia de ninguna categoría."
+  },
+  "US|fulgencio batista": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo aparece el nombre del personaje histórico sin contexto adicional."
+  },
+  "US|2026 united states strikes on cuba": {
+   "labels": [
+    "conflicto"
+   ],
+   "conf": 0.95,
+   "motivo": "El tema refiere explícitamente a bombardeos o ataques militares de Estados Unidos en Cuba."
+  },
+  "US|boots southerland": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo aparece un nombre sin titulares que indiquen alguna categoría."
+  },
+  "US|irlene mandrell": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo aparece el nombre de la artista sin evidencia adicional."
+  },
+  "US|louise mandrell": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo aparece el nombre de la artista sin evidencia adicional."
+  },
+  "FR|joy valentin": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia policial sobre la desaparición y muerte accidental de una adolescente en Francia."
+  },
+  "FR|franceinfo": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Titulares variados de actualidad, incluyendo investigación médica con IA pero no contenido audiovisual generado por IA."
+  },
+  "FR|orange": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de tecnología y telecomunicaciones sobre correo electrónico y telefonía móvil."
+  },
+  "FR|cuba": {
+   "labels": [
+    "conflicto"
+   ],
+   "conf": 0.95,
+   "motivo": "Informa sobre bombardeos y ataques militares estadounidenses contra Cuba y sus consecuencias."
+  },
+  "FR|aurore berge": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia de política interna francesa sobre una denuncia judicial."
+  },
+  "FR|max": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias misceláneas sobre un cachorro del Vaticano y récords de audiencia televisiva."
+  },
+  "FR|marco rubio": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo aparece el nombre del político sin titulares de respaldo."
+  },
+  "FR|e t l'extra terrestre": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Referencia únicamente a la película E.T., sin relación con las categorías."
+  },
+  "FR|alsace": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias regionales de Alsacia sobre astrofísicos y un caso de racismo."
+  },
+  "FR|brigitte bardot": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia cultural sobre el aniversario del fallecimiento de Brigitte Bardot."
+  },
+  "FR|guillaume kasbarian": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre política interna y alianzas partidarias en Francia."
+  },
+  "FR|l'equipe": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias de deportes y un homenaje póstumo a un asistente de televisión."
+  },
+  "FR|louis garrel": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia de cine sobre los próximos estrenos del actor Louis Garrel."
+  },
+  "FR|mathis": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticia judicial sobre el juicio por asesinato de un menor en Francia."
+  },
+  "FR|meteo": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Pronóstico meteorológico sobre tormentas y nieve en Francia."
+  },
+  "FR|nouvel an": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Información meteorológica y de festejos de Año Nuevo."
+  },
+  "MX|julian quinones": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticia sobre el fallecimiento de la esposa del futbolista Julián Quiñones."
+  },
+  "MX|cuba": {
+   "labels": [
+    "conflicto"
+   ],
+   "conf": 0.95,
+   "motivo": "Trata sobre el ataque militar de Estados Unidos a Cuba y las reacciones internacionales."
+  },
+  "MX|unicornio negro": {
+   "labels": [],
+   "conf": 0.92,
+   "motivo": "Noticia policial sobre el asesinato armado de un brujo y su esposa en Veracruz, no es conflicto bélico."
+  },
+  "MX|feijoo": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre política interna y negociaciones de investidura en España."
+  },
+  "MX|alvarez de toledo": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias sobre debate parlamentario y lenguas cooficiales en el Congreso español."
+  },
+  "MX|harry potter": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias de entretenimiento sobre la serie televisiva de Harry Potter en HBO."
+  },
+  "MX|miguel diaz canel": {
+   "labels": [],
+   "conf": 0.75,
+   "motivo": "Es un perfil sobre la trayectoria política de Miguel Díaz-Canel sin detallar acciones bélicas."
+  },
+  "MX|la habana": {
+   "labels": [
+    "conflicto"
+   ],
+   "conf": 0.95,
+   "motivo": "Reporta una operación militar estadounidense contra un astillero naval en La Habana y evacuaciones."
+  },
+  "MX|marco rubio": {
+   "labels": [],
+   "conf": 0.7,
+   "motivo": "Trata sobre una citación del Senado estadounidense a Marco Rubio, tema de política interna vinculado al ataque."
+  },
+  "MX|julian andres quinones": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Solo aparece el nombre propio sin titulares que lo asocien a una categoría."
+  },
+  "MX|catemaco": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias locales de México sobre el asesinato de un brujo y la elección de su sucesor."
+  },
+  "MX|el diario de chihuahua": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Noticias locales de sucesos policiales y accidentes viales en Chihuahua."
+  },
+  "MX|eln": {
+   "labels": [],
+   "conf": 0.75,
+   "motivo": "Declaraciones políticas sobre traslados y recompensas de líderes del ELN sin describir enfrentamientos armados."
+  },
+  "MX|gustavo napoles": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Noticias deportivas sobre fútbol mexicano."
+  },
+  "MX|kremlin": {
+   "labels": [],
+   "conf": 0.7,
+   "motivo": "Reacciones diplomáticas del Kremlin ante planes de ataque en Cuba y caída de un dron en Polonia."
+  },
+  "MX|la argentina": {
+   "labels": [],
+   "conf": 0.98,
+   "motivo": "Mezcla una detención policial en Michoacán y un emprendimiento de cosmética en Argentina."
+  }
+ }
+}
