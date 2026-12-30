@@ -1,0 +1,251 @@
+{
+ "excluidos_rescatables": [],
+ "picos": {
+  "US|cuba": {
+   "labels": [
+    "conflicto"
+   ],
+   "conf": 0.95,
+   "motivo": "Trata sobre ataques militares de Estados Unidos contra Cuba y sus repercusiones internacionales."
+  },
+  "US|anthony davis": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre un traspaso de jugadores en la NBA."
+  },
+  "US|draymond green": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre un traspaso de baloncesto en la NBA."
+  },
+  "US|aspen": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre celebridades esquiando y moda en Aspen."
+  },
+  "US|hawaii": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre incendios forestales y erupciones volcánicas en Hawái."
+  },
+  "US|michael douglas": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre la vida personal de Michael Douglas y Catherine Zeta-Jones."
+  },
+  "US|sheinbaum": {
+   "labels": [],
+   "conf": 0.75,
+   "motivo": "Trata sobre declaraciones políticas y diplomáticas entre Trump y Sheinbaum, sin confirmar conflicto armado directo."
+  },
+  "US|mazzy star": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Solo menciona el nombre de la banda musical sin evidencia de ninguna categoría."
+  },
+  "US|collin gosselin": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre conflictos familiares entre celebridades de televisión."
+  },
+  "US|molly ringwald": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre recuerdos cinematográficos de la actriz Molly Ringwald."
+  },
+  "US|ali larter": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre vacaciones de la actriz Ali Larter."
+  },
+  "US|chase": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el estado de salud de una figura de televisión."
+  },
+  "US|judi dench": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre homenajes y declaraciones en el ámbito de la actuación."
+  },
+  "US|law roach": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre la relación laboral entre el estilista Law Roach y Zendaya."
+  },
+  "US|nick cannon's": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre problemas fiscales y demandas financieras de Nick Cannon."
+  },
+  "US|taiwan": {
+   "labels": [],
+   "conf": 0.8,
+   "motivo": "Trata sobre análisis geopolítico y escenarios hipotéticos respecto a Taiwán, no sobre un conflicto armado en curso allí."
+  },
+  "FR|cuba": {
+   "labels": [
+    "conflicto"
+   ],
+   "conf": 0.95,
+   "motivo": "Trata directamente sobre ataques y bombardeos estadounidenses contra Cuba."
+  },
+  "FR|nouvel an": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "El tema central es el Año Nuevo con noticias variadas de clima, sociedad y una mención aislada a una tregua."
+  },
+  "FR|joseph menconi": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre un asesinato vinculado al crimen organizado en Cannes, no sobre un conflicto bélico."
+  },
+  "FR|bresil": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre comercio exterior, clima y medio ambiente en Brasil."
+  },
+  "FR|alain jerome": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el fallecimiento de un presentador de televisión francés."
+  },
+  "FR|raymond domenech": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre declaraciones personales de Raymond Domenech sobre la salud de su hijo."
+  },
+  "FR|marie louise bresson": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre la biografía de la nueva persona más longeva conocida en Francia."
+  },
+  "FR|draymond green": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre rumores de fichajes en la NBA."
+  },
+  "FR|mongolie": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre la entronización de un líder espiritual budista en Mongolia."
+  },
+  "FR|theranos": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el caso judicial de fraude de Theranos."
+  },
+  "FR|joel martin": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el fallecimiento y homenaje a un humorista francés."
+  },
+  "FR|les eternels film 2021": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre una película de cine."
+  },
+  "FR|dune": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el estreno y polémica cinematográfica de la película Dune."
+  },
+  "FR|le vent de la plaine": {
+   "labels": [],
+   "conf": 0.9,
+   "motivo": "Solo menciona el título de una obra sin evidencia de las categorías."
+  },
+  "FR|caradisiac": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre seguridad vial y autopistas en Francia."
+  },
+  "FR|cnc": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre declaraciones acerca de la industria cinematográfica francesa."
+  },
+  "MX|julian quinones": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre el fallecimiento de la esposa del futbolista Julián Quiñones."
+  },
+  "MX|catemaco": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre un homicidio local en Catemaco, no sobre un conflicto armado bélico."
+  },
+  "MX|unicornio negro": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre el asesinato de un personaje local en Veracruz, no sobre una guerra."
+  },
+  "MX|cuba": {
+   "labels": [
+    "conflicto"
+   ],
+   "conf": 0.9,
+   "motivo": "Trata sobre el ataque militar de Estados Unidos contra Cuba y un posible contragolpe."
+  },
+  "MX|pablo lyle": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre la situación legal y liberación del actor Pablo Lyle."
+  },
+  "MX|calendario": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre calendarios escolares, festivos y astronómicos."
+  },
+  "MX|santos": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre la muerte de un futbolista brasileño en un accidente marítimo."
+  },
+  "MX|clint eastwood": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre homenajes tras el fallecimiento del actor Clint Eastwood."
+  },
+  "MX|ambito": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Agrupa noticias generales variadas de un medio sin un enfoque en las categorías."
+  },
+  "MX|cade cowell": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre fútbol mexicano y fichajes deportivos."
+  },
+  "MX|diaz canel": {
+   "labels": [],
+   "conf": 0.85,
+   "motivo": "Trata sobre política interna, críticas y gestos diplomáticos en torno a Díaz-Canel."
+  },
+  "MX|la habana": {
+   "labels": [],
+   "conf": 0.65,
+   "motivo": "Trata principalmente sobre manifestaciones, exhibición ante la ONU y temor ciudadano en La Habana, no del combate en sí."
+  },
+  "MX|premier league": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre horarios y transmisión de partidos de fútbol de la Premier League."
+  },
+  "MX|ewtn news": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre noticias religiosas y del Vaticano."
+  },
+  "MX|la matanza": {
+   "labels": [],
+   "conf": 0.95,
+   "motivo": "Trata sobre un crimen policial y detenciones en La Matanza."
+  },
+  "MX|llego": {
+   "labels": [],
+   "conf": 0.99,
+   "motivo": "Trata sobre noticias generales acerca de una mascota papal y un tren del metro."
+  }
+ }
+}
